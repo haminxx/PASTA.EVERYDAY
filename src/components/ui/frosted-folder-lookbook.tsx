@@ -74,7 +74,7 @@ export function FrostedFolderLookbook({
           <div className="perspective-[1200px]">
             <motion.div
               className={cn(
-                "relative mx-auto aspect-[4/3] w-full max-w-md rounded-2xl border border-white/40 bg-gradient-to-br from-[#e8ede3]/90 to-[#c5d4bc]/80 p-6 shadow-2xl backdrop-blur-xl"
+                "relative mx-auto aspect-[4/3] w-full max-w-md rounded-2xl border border-white/20 bg-gradient-to-br from-[#2a241f]/95 to-[#1a1612]/90 p-6 shadow-2xl backdrop-blur-xl"
               )}
               style={{ transformStyle: "preserve-3d" }}
             >

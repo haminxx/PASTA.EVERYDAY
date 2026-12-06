@@ -1,5 +1,5 @@
 /**
- * Emits a Cloudflare MCP `execute` snippet that uploads static assets and deploys pasta-everyday-web.
+ * Emits a Cloudflare MCP `execute` snippet that uploads static assets and deploys pasta-everyday (app).
  * Usage: node scripts/generate-cf-web-deploy.mjs > /tmp/cf-web-deploy-fn.txt
  */
 import fs from "node:fs";
@@ -8,7 +8,8 @@ import path from "node:path";
 import { buildAssetManifest } from "./build-cf-asset-manifest.mjs";
 
 const ACCOUNT_ID = "3dd019878a2a18acdd4b9b721017535a";
-const SCRIPT_NAME = "pasta-everyday-web";
+const APP_ORIGIN = "https://pasta-everyday.wildkid123456.workers.dev";
+const SCRIPT_NAME = "pasta-everyday";
 const STATIC_DIR = path.resolve(".vercel/output/static");
 const WORKER_DIR = path.join(STATIC_DIR, "_worker.js");
 async function readFilesBase64(manifest) {

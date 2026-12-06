@@ -12,8 +12,8 @@ binding = "PASTA_BUCKET"
 bucket_name = "pasta-everyday-data"
 
 [vars]
-CORS_ORIGIN = "https://pasta-everyday-web.wildkid123456.workers.dev"
-FRONTEND_URL = "https://pasta-everyday-web.wildkid123456.workers.dev"
+CORS_ORIGIN = "https://pasta-everyday.wildkid123456.workers.dev"
+FRONTEND_URL = "https://pasta-everyday.wildkid123456.workers.dev"
 COOKIE_SECURE = "true"
 
 # Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET

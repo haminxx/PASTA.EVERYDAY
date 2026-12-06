@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import gsap from "gsap";
-import Image from "next/image";
 import { ChefHat, Play, Star } from "lucide-react";
+import { SafeRecipeImage } from "@/components/ui/safe-recipe-image";
 import type { Dish } from "@/lib/dish-types";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -90,14 +90,7 @@ function DishDetailPanel({
                 className="flex items-center gap-2 rounded-lg border border-[#3d3530] bg-[#12100e]/60 p-2"
               >
                 <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-md">
-                  <Image
-                    src={ing.imageUrl}
-                    alt={ing.name}
-                    fill
-                    className="object-cover"
-                    sizes="40px"
-                    unoptimized
-                  />
+                  <SafeRecipeImage src={ing.imageUrl} alt={ing.name} fill sizes="40px" />
                 </div>
                 <div className="min-w-0">
                   <p className="font-medium text-[#f0ebe3]">{ing.name}</p>
@@ -221,14 +214,19 @@ export function DishOrbitCarousel({
   }
 
   return (
-    <div className={cn("grid gap-6 lg:grid-cols-[1fr_minmax(280px,360px)]", className)}>
-      <div className="flex flex-col">
+    <div
+      className={cn(
+        "grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(300px,380px)] lg:items-start",
+        className
+      )}
+    >
+      <div className="order-2 flex flex-col lg:order-1">
         <p className="mb-2 text-center font-mono text-[10px] uppercase tracking-[0.2em] text-[#c4956a]">
           Today&apos;s orbit · swipe
         </p>
         <div
           ref={stageRef}
-          className="relative mx-auto h-[320px] w-full max-w-md touch-pan-y"
+          className="relative mx-auto h-[min(52vw,340px)] min-h-[280px] w-full max-w-lg touch-pan-y sm:h-[340px]"
           style={{ perspective: 900 }}
           onPointerDown={onPointerDown}
           onPointerUp={onPointerUp}
@@ -245,7 +243,7 @@ export function DishOrbitCarousel({
                   cardRefs.current[i] = el;
                 }}
                 className={cn(
-                  "absolute left-1/2 top-1/2 w-[58%] max-w-[220px] -translate-x-1/2 -translate-y-1/2 cursor-pointer rounded-2xl border text-left transition-shadow",
+                  "absolute left-1/2 top-1/2 w-[70%] max-w-[260px] -translate-x-1/2 -translate-y-1/2 cursor-pointer rounded-2xl border text-left transition-shadow sm:w-[62%] sm:max-w-[240px]",
                   isFront
                     ? "border-[#e8a87c]/50 shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
                     : "border-[#3d3530]/80"
@@ -254,18 +252,18 @@ export function DishOrbitCarousel({
                 onClick={() => setIndex(i)}
               >
                 <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-[#1a1612]">
-                  <Image
+                  <SafeRecipeImage
                     src={dish.heroImage}
                     alt={dish.recipe.name}
                     fill
-                    className="object-cover"
-                    sizes="220px"
+                    sizes="(max-width:768px) 260px, 220px"
                     priority={isFront}
-                    unoptimized
                   />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1a1410] via-[#1a1410]/80 to-transparent p-3">
-                    <p className="text-sm font-semibold text-[#f5efe6]">{dish.title}</p>
-                    <p className="text-[10px] text-[#e8a87c]">{dish.region}</p>
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1a1410] via-[#1a1410]/90 to-transparent p-3">
+                    <p className="line-clamp-2 text-sm font-semibold leading-snug text-[#f5efe6]">
+                      {dish.recipe.name}
+                    </p>
+                    <p className="mt-0.5 truncate text-[10px] text-[#e8a87c]">{dish.region}</p>
                   </div>
                 </div>
               </button>
@@ -289,11 +287,13 @@ export function DishOrbitCarousel({
       </div>
 
       {activeDish ? (
-        <DishDetailPanel
-          dish={activeDish}
-          onPlayVideo={() => onPlayVideo?.(activeDish)}
-          onCook={() => onCook?.(activeDish)}
-        />
+        <div className="order-1 lg:order-2 lg:sticky lg:top-20">
+          <DishDetailPanel
+            dish={activeDish}
+            onPlayVideo={() => onPlayVideo?.(activeDish)}
+            onCook={() => onCook?.(activeDish)}
+          />
+        </div>
       ) : null}
     </div>
   );

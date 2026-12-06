@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import { X } from "lucide-react";
+import { normalizeYoutubeId } from "@/lib/recipe-images";
 
 type YoutubePlayerModalProps = {
   open: boolean;
@@ -16,9 +17,12 @@ export function YoutubePlayerModal({
   videoId,
   title = "Recipe video",
 }: YoutubePlayerModalProps) {
+  const id = normalizeYoutubeId(videoId);
+  const show = open && Boolean(id);
+
   return (
     <AnimatePresence>
-      {open && videoId ? (
+      {open ? (
         <motion.div
           className="fixed inset-0 z-[60] flex items-center justify-center bg-[#1a1410]/85 p-4 backdrop-blur-md"
           initial={{ opacity: 0 }}
@@ -44,15 +48,22 @@ export function YoutubePlayerModal({
                 <X className="h-4 w-4" />
               </button>
             </div>
-            <div className="relative aspect-video w-full bg-black">
-              <iframe
-                className="absolute inset-0 h-full w-full"
-                src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`}
-                title={title}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-            </div>
+            {show ? (
+              <div className="relative aspect-video w-full bg-black">
+                <iframe
+                  className="absolute inset-0 h-full w-full"
+                  src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
+                  title={title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            ) : (
+              <div className="flex aspect-video items-center justify-center bg-[#1a1612] px-6 text-center text-sm text-[#9a8f82]">
+                No video linked for this dish yet. Try another recipe from today&apos;s
+                orbit.
+              </div>
+            )}
           </motion.div>
         </motion.div>
       ) : null}

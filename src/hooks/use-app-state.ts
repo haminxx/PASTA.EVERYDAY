@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { pullRemoteState, pushRemoteState } from "@/lib/cloud-store";
+import { loadClientCatalog } from "@/lib/load-client-catalog";
 import { loadLocalState, saveLocalState } from "@/lib/local-store";
 import type { LocalAppState } from "@/lib/types";
 
@@ -10,10 +11,18 @@ export function useAppState() {
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
-    pullRemoteState().then((remote) => {
-      if (remote) setState(remote);
+    void (async () => {
+      const catalog = await loadClientCatalog();
+      setState((prev) => ({ ...prev, recipes: catalog }));
+      const remote = await pullRemoteState();
+      if (remote) {
+        setState((prev) => ({
+          ...remote,
+          recipes: catalog,
+        }));
+      }
       setHydrated(true);
-    });
+    })();
   }, []);
 
   useEffect(() => {

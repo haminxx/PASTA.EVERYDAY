@@ -4,16 +4,13 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-
-const HERO =
-  "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80";
-const HERO_ALT = [
-  "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-  "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-  "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-  "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-  "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-];
+import {
+  HERO_PHOTO_BY_SLUG,
+  HERO_PHOTO_POOL,
+  YOUTUBE_BY_SLUG,
+  YOUTUBE_POOL,
+  heroImageUrl,
+} from "./catalog-media-data.mjs";
 
 /** @type {Array<{slug:string,name:string,nameKo?:string,region:string,history:string,social:string,pasta:string,sauce:string[]}>} */
 const DISHES = [
@@ -72,7 +69,11 @@ function slugify(s) {
 
 function buildRecipe(d, i) {
   const id = `pasta_${d.slug.replace(/-/g, "_")}`;
-  const heroImage = HERO_ALT[i % HERO_ALT.length] ?? HERO;
+  const photoId =
+    HERO_PHOTO_BY_SLUG[d.slug] ?? HERO_PHOTO_POOL[i % HERO_PHOTO_POOL.length];
+  const heroImage = heroImageUrl(photoId);
+  const youtubeVideoId =
+    YOUTUBE_BY_SLUG[d.slug] ?? YOUTUBE_POOL[i % YOUTUBE_POOL.length];
   const ingredients = [
     { id: "i1", name: d.pasta, amount: "400g" },
     ...d.sauce.slice(0, 4).map((name, j) => ({
@@ -95,7 +96,7 @@ function buildRecipe(d, i) {
     history: d.history,
     socialContext: d.social,
     heroImage,
-    youtubeVideoId: "8oV6wj9gQ0A",
+    youtubeVideoId,
     ingredients,
     steps,
   };

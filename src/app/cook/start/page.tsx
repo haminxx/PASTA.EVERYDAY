@@ -1,19 +1,20 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useMemo } from "react";
+import { useEffect, useState } from "react";
 import { CookStartStage } from "@/components/cook-start-stage";
 import { SEED_RECIPES } from "@/data/seed-recipes";
-import { loadLocalState } from "@/lib/local-store";
+import { loadClientCatalog } from "@/lib/load-client-catalog";
+import type { PastaRecipe } from "@/lib/types";
 
 export default function CookStartPage() {
   const params = useSearchParams();
   const today = params.get("today") === "1";
   const recipeId = params.get("recipe");
 
-  const recipes = useMemo(() => {
-    const state = loadLocalState();
-    return state.recipes?.length ? state.recipes : SEED_RECIPES;
+  const [recipes, setRecipes] = useState<PastaRecipe[]>(SEED_RECIPES);
+  useEffect(() => {
+    loadClientCatalog().then(setRecipes);
   }, []);
 
   return (

@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import { ChevronRight, FolderOpen, X } from "lucide-react";
-import Image from "next/image";
+import { SafeRecipeImage } from "@/components/ui/safe-recipe-image";
 import { useCallback, useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -114,13 +114,11 @@ export function FrostedFolderLookbook({
                       transition={{ type: "spring", stiffness: 120, damping: 18 }}
                     >
                       <div className="relative h-36 w-full shrink-0 sm:h-44">
-                        <Image
+                        <SafeRecipeImage
                           src={sheet.imageUrl}
                           alt={sheet.title}
                           fill
-                          className="object-cover"
                           sizes="400px"
-                          unoptimized
                         />
                       </div>
                       <div className="flex-1 overflow-y-auto p-4">

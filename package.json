@@ -8,6 +8,7 @@
     "pages:build": "npm run build && npx @cloudflare/next-on-pages@1",
     "pages:build:prod": "BUILD_ID=$(date +%s) NEXT_PUBLIC_API_URL=https://pasta-everyday-api.wildkid123456.workers.dev NEXT_PUBLIC_API_PROXY=false npm run pages:build",
     "catalog:build": "node scripts/build-world-catalog.mjs",
+    "catalog:validate": "node scripts/validate-catalog-media.mjs",
     "start": "next start",
     "lint": "eslint",
     "worker:dev": "npm run dev --prefix worker",

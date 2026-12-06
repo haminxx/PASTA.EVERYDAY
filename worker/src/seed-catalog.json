@@ -8,7 +8,7 @@
       "region": "Lazio, Italy",
       "history": "Roman classic of guanciale, pecorino, and eggs—traditionally without cream.",
       "socialContext": "Roman weeknight comfort; guanciale vs pancetta is eternal debate.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format",
       "youtubeVideoId": "8oV6wj9gQ0A",
       "ingredients": [
         {
@@ -42,19 +42,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Guanciale and Pecorino Romano for Spaghetti alla Carbonara.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -66,8 +66,8 @@
       "region": "Rome, Italy",
       "history": "Shepherd's pasta emulsified with pecorino and pepper.",
       "socialContext": "Technique test—creaminess without cream.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format",
+      "youtubeVideoId": "_T6jkRvhlkk",
       "ingredients": [
         {
           "id": "i1",
@@ -90,19 +90,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Pecorino Romano and Black pepper for Cacio e Pepe.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Tonnarelli in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -114,8 +114,8 @@
       "region": "Amatrice, Lazio",
       "history": "Tomato joined guanciale and pecorino in the 18th century.",
       "socialContext": "Strict Amatriciana skips onion and garlic.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80&auto=format",
+      "youtubeVideoId": "wR0Ntk0D3y0",
       "ingredients": [
         {
           "id": "i1",
@@ -148,19 +148,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Guanciale and Tomato for Bucatini all'Amatriciana.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Bucatini in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -172,8 +172,8 @@
       "region": "Liguria, Italy",
       "history": "Basil pesto with pine nuts and Parmigiano.",
       "socialContext": "Coastal summer staple; potatoes and beans often join.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format",
+      "youtubeVideoId": "rKlOe0Lweqo",
       "ingredients": [
         {
           "id": "i1",
@@ -206,19 +206,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Basil and Pine nuts for Trofie al Pesto.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Trofie in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -230,8 +230,8 @@
       "region": "Rome, Italy",
       "history": "Quick angry chili-garlic tomato sauce.",
       "socialContext": "Student kitchens and late-night Rome.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80&auto=format",
+      "youtubeVideoId": "6HMPphtS7fA",
       "ingredients": [
         {
           "id": "i1",
@@ -264,19 +264,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Tomato and Garlic for Penne all'Arrabbiata.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Penne in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -288,8 +288,8 @@
       "region": "Lazio, Italy",
       "history": "Carbonara's ancestor—guanciale and pecorino only.",
       "socialContext": "Pre-tomato Roman purity on the plate.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format",
+      "youtubeVideoId": "vDzj-I9m0Cw",
       "ingredients": [
         {
           "id": "i1",
@@ -317,19 +317,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Guanciale and Pecorino for Spaghetti alla Gricia.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -341,8 +341,8 @@
       "region": "Catania, Sicily",
       "history": "Fried eggplant, ricotta salata, and tomato from Catania.",
       "socialContext": "Named for Bellini's opera; Sicilian pride.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format",
+      "youtubeVideoId": "LWXB4-F_TYY",
       "ingredients": [
         {
           "id": "i1",
@@ -375,19 +375,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Eggplant and Tomato for Pasta alla Norma.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Rigatoni in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -399,8 +399,8 @@
       "region": "New York / Italy-inspired",
       "history": "Spring vegetables in light cream or olive sauce.",
       "socialContext": "1970s NY invention; vegetable celebration.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1546549036-9a259d99d021?w=1200&q=80&auto=format",
+      "youtubeVideoId": "3vUtRRZG0xY",
       "ingredients": [
         {
           "id": "i1",
@@ -433,19 +433,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Zucchini and Peas for Pasta Primavera.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1546549036-9a259d99d021?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Penne in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1546549036-9a259d99d021?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1546549036-9a259d99d021?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -457,8 +457,8 @@
       "region": "Campania, Italy",
       "history": "Olives, capers, anchovies in bold tomato.",
       "socialContext": "Neapolitan pantry rescue—big aroma, fast cook.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1588060581093-56bbb45daf32?w=1200&q=80&auto=format",
+      "youtubeVideoId": "5UMm7i5wa8A",
       "ingredients": [
         {
           "id": "i1",
@@ -491,19 +491,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Tomato and Olives for Spaghetti alla Puttanesca.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1588060581093-56bbb45daf32?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1588060581093-56bbb45daf32?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1588060581093-56bbb45daf32?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -515,8 +515,8 @@
       "region": "Emilia-Romagna, Italy",
       "history": "Slow meat ragù with soffritto—not spaghetti in Bologna.",
       "socialContext": "Sunday simmer; nonna's patience in a pot.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1598866828234-e33d6b0deecf?w=1200&q=80&auto=format",
+      "youtubeVideoId": "3AAdKlDUYgM",
       "ingredients": [
         {
           "id": "i1",
@@ -549,19 +549,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Beef and Pork for Tagliatelle al Ragù.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1598866828234-e33d6b0deecf?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Tagliatelle in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1598866828234-e33d6b0deecf?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1598866828234-e33d6b0deecf?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -573,8 +573,8 @@
       "region": "Emilia-Romagna, Italy",
       "history": "Layered sheets with ragù and béchamel.",
       "socialContext": "Family gatherings; every household has layers.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=1200&q=80&auto=format",
+      "youtubeVideoId": "kUEfbSYLGxI",
       "ingredients": [
         {
           "id": "i1",
@@ -602,19 +602,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Ragù and Béchamel for Lasagne alla Bolognese.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Lasagne sheets in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -626,8 +626,8 @@
       "region": "Campania, Italy",
       "history": "Clams in white wine or tomato—Naples seaside.",
       "socialContext": "August beach lunch; bianco vs rosso split tables.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1563379091339-031b2629d8a1?w=1200&q=80&auto=format",
+      "youtubeVideoId": "9x1uufY8Z8w",
       "ingredients": [
         {
           "id": "i1",
@@ -660,19 +660,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Clams and Garlic for Spaghetti alle Vongole.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-031b2629d8a1?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-031b2629d8a1?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-031b2629d8a1?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -684,8 +684,8 @@
       "region": "Naples, Italy",
       "history": "Cannellini and short pasta in brothy tomato.",
       "socialContext": "Cucina povera that feeds a crowd.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1589923188913-32d04ac2a9a4?w=1200&q=80&auto=format",
+      "youtubeVideoId": "1HNLjh8D0Jc",
       "ingredients": [
         {
           "id": "i1",
@@ -713,19 +713,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Cannellini and Tomato for Pasta e Fagioli.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1589923188913-32d04ac2a9a4?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Ditalini in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1589923188913-32d04ac2a9a4?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1589923188913-32d04ac2a9a4?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -737,8 +737,8 @@
       "region": "Naples, Italy",
       "history": "Garlic, olive oil, chili—midnight minimalism.",
       "socialContext": "When the fridge is empty but love remains.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1595299975689-c73a1dccc9d0?w=1200&q=80&auto=format",
+      "youtubeVideoId": "CFkzxLBZ11c",
       "ingredients": [
         {
           "id": "i1",
@@ -766,19 +766,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Garlic and Olive oil for Spaghetti Aglio e Olio.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1595299975689-c73a1dccc9d0?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1595299975689-c73a1dccc9d0?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1595299975689-c73a1dccc9d0?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -790,8 +790,8 @@
       "region": "Amalfi Coast, Italy",
       "history": "Lemon zest and juice with butter and pasta water.",
       "socialContext": "Coastal bright lunch after swimming.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1619224898541-0d8edf059c9c?w=1200&q=80&auto=format",
+      "youtubeVideoId": "GySm4T0Pv1M",
       "ingredients": [
         {
           "id": "i1",
@@ -824,19 +824,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Lemon and Butter for Linguine al Limone.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1619224898541-0d8edf059c9c?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Linguine in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1619224898541-0d8edf059c9c?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1619224898541-0d8edf059c9c?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -848,8 +848,8 @@
       "region": "Southern Italy",
       "history": "Baked ziti-style with cheese crust.",
       "socialContext": "Sunday bake; leftovers fought over.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1498576375093-f84582bb455a?w=1200&q=80&auto=format",
+      "youtubeVideoId": "nJzYcgF4wnk",
       "ingredients": [
         {
           "id": "i1",
@@ -877,19 +877,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Ricotta and Mozzarella for Pasta al Forno.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1498576375093-f84582bb455a?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Ziti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1498576375093-f84582bb455a?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1498576375093-f84582bb455a?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -901,8 +901,8 @@
       "region": "Puglia, Italy",
       "history": "Ear pasta with turnip tops, anchovy, chili.",
       "socialContext": "Barese Sunday tradition.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1551462147-8580e5b4d0f2?w=1200&q=80&auto=format",
+      "youtubeVideoId": "ZS3mgSfcsJM",
       "ingredients": [
         {
           "id": "i1",
@@ -930,19 +930,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Broccoli rabe and Anchovy for Orecchiette con Cime di Rapa.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551462147-8580e5b4d0f2?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Orecchiette in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551462147-8580e5b4d0f2?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551462147-8580e5b4d0f2?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -954,8 +954,8 @@
       "region": "Sicily, Italy",
       "history": "Sweet-sour eggplant caponata tossed with pasta.",
       "socialContext": "Antipasto becomes main on hot days.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format",
+      "youtubeVideoId": "7JFLn75UoG0",
       "ingredients": [
         {
           "id": "i1",
@@ -988,19 +988,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Eggplant and Celery for Pasta con Caponata.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Cavatelli in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1012,8 +1012,8 @@
       "region": "Campania, Italy",
       "history": "Ripe tomatoes, basil, olive oil—childhood benchmark.",
       "socialContext": "The dish you judge every trattoria by.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format",
+      "youtubeVideoId": "1K7MyuZVGz4",
       "ingredients": [
         {
           "id": "i1",
@@ -1041,19 +1041,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare San Marzano tomato and Basil for Spaghetti al Pomodoro.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1065,8 +1065,8 @@
       "region": "Rome / USA",
       "history": "Tomato cream with vodka lift.",
       "socialContext": "1980s restaurant classic; still beloved.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1645112415341-8e9721a8a06c?w=1200&q=80&auto=format",
+      "youtubeVideoId": "p7d_7t8LmBA",
       "ingredients": [
         {
           "id": "i1",
@@ -1099,19 +1099,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Tomato and Cream for Penne alla Vodka.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1645112415341-8e9721a8a06c?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Penne in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1645112415341-8e9721a8a06c?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1645112415341-8e9721a8a06c?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1123,8 +1123,8 @@
       "region": "Sicily, Italy",
       "history": "Fried eggplant ribbons in tomato sauce.",
       "socialContext": "Summer Sicilian table staple.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format",
+      "youtubeVideoId": "6BdxrVCfr8s",
       "ingredients": [
         {
           "id": "i1",
@@ -1152,19 +1152,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Eggplant and Tomato for Pasta alla Melanzane.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Rigatoni in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1176,8 +1176,8 @@
       "region": "Emilia-Romagna, Italy",
       "history": "Meat-filled tortellini in capon broth.",
       "socialContext": "Christmas Eve ritual in Bologna.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1529042410759-befb1204c0a0?w=1200&q=80&auto=format",
+      "youtubeVideoId": "0ieLd9tNpOo",
       "ingredients": [
         {
           "id": "i1",
@@ -1200,19 +1200,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Capon broth and Parmesan for Tortellini in Brodo.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1529042410759-befb1204c0a0?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Tortellini in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1529042410759-befb1204c0a0?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1529042410759-befb1204c0a0?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1224,8 +1224,8 @@
       "region": "Naples, Italy",
       "history": "Lentils and pasta for New Year's luck.",
       "socialContext": "Coins in the pot—prosperity symbolism.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1543339494-baa90c5ddef9?w=1200&q=80&auto=format",
+      "youtubeVideoId": "UcZ3lK4_cOk",
       "ingredients": [
         {
           "id": "i1",
@@ -1253,19 +1253,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Lentils and Tomato for Pasta e Lenticchie.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1543339494-baa90c5ddef9?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Ditalini in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1543339494-baa90c5ddef9?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1543339494-baa90c5ddef9?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1277,8 +1277,8 @@
       "region": "Palermo, Sicily",
       "history": "Eggplant, pine nuts, raisins in tomato.",
       "socialContext": "Arab-Norman flavors on one plate.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1563379091339-031b2629d8a1?w=1200&q=80&auto=format",
+      "youtubeVideoId": "9nomYg7E6xs",
       "ingredients": [
         {
           "id": "i1",
@@ -1311,19 +1311,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Eggplant and Raisins for Pasta alla Siciliana.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-031b2629d8a1?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Penne in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-031b2629d8a1?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-031b2629d8a1?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1335,8 +1335,8 @@
       "region": "Italian-American",
       "history": "Large meatballs with tomato gravy.",
       "socialContext": "Sunday family tables in Brooklyn.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1529042410759-befb1204c0a0?w=1200&q=80&auto=format",
+      "youtubeVideoId": "iyYyjKF3kDw",
       "ingredients": [
         {
           "id": "i1",
@@ -1364,19 +1364,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Beef-pork meatballs and Tomato sauce for Spaghetti and Meatballs.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1529042410759-befb1204c0a0?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1529042410759-befb1204c0a0?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1529042410759-befb1204c0a0?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1388,8 +1388,8 @@
       "region": "Rome, Italy",
       "history": "Butter and Parmigiano emulsion—Alfredo's original.",
       "socialContext": "Roman simplicity; American creamier cousin.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1645112415341-8e9721a8a06c?w=1200&q=80&auto=format",
+      "youtubeVideoId": "TmLfqWQ_jpk",
       "ingredients": [
         {
           "id": "i1",
@@ -1417,19 +1417,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Butter and Parmesan for Fettuccine Alfredo.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1645112415341-8e9721a8a06c?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Fettuccine in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1645112415341-8e9721a8a06c?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1645112415341-8e9721a8a06c?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1441,8 +1441,8 @@
       "region": "Naples, Italy",
       "history": "Peas in onion-butter base with pasta.",
       "socialContext": "Spring pea sweetness in minutes.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format",
+      "youtubeVideoId": "eI4_-WgOdE0",
       "ingredients": [
         {
           "id": "i1",
@@ -1475,19 +1475,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Peas and Onion for Pasta e Piselli.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Ditalini in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1499,8 +1499,8 @@
       "region": "Naples, Italy",
       "history": "Onion-beef stew—not pesto—over pasta.",
       "socialContext": "Hours of onion caramel; Neapolitan feast.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format",
+      "youtubeVideoId": "2d83kl7r8hI",
       "ingredients": [
         {
           "id": "i1",
@@ -1528,19 +1528,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Onion and Beef for Pasta alla Genovese.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Ziti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1552,8 +1552,8 @@
       "region": "Rome, Italy",
       "history": "Raw tomato basil sauce—no heat on sauce.",
       "socialContext": "August no-cook dinner.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format",
+      "youtubeVideoId": "mGwu3XOP3nQ",
       "ingredients": [
         {
           "id": "i1",
@@ -1586,19 +1586,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Fresh tomato and Basil for Pasta alla Checca.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1610,8 +1610,8 @@
       "region": "Tuscany, Italy",
       "history": "Wide ribbons with wild boar ragù.",
       "socialContext": "Hunting season festivals in Chianti.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1598866828234-e33d6b0deecf?w=1200&q=80&auto=format",
+      "youtubeVideoId": "HkZ2Vq3FX6c",
       "ingredients": [
         {
           "id": "i1",
@@ -1639,19 +1639,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Wild boar and Red wine for Pappardelle al Cinghiale.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1598866828234-e33d6b0deecf?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Pappardelle in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1598866828234-e33d6b0deecf?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1598866828234-e33d6b0deecf?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1663,8 +1663,8 @@
       "region": "Campania, Italy",
       "history": "Potato gnocchi baked with tomato and mozzarella.",
       "socialContext": "Comfort bake from Sorrento coast.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1551462147-8580e5b4d0f2?w=1200&q=80&auto=format",
+      "youtubeVideoId": "R5MHdi2pKd0",
       "ingredients": [
         {
           "id": "i1",
@@ -1692,19 +1692,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Tomato and Mozzarella for Gnocchi alla Sorrentina.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551462147-8580e5b4d0f2?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Gnocchi in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551462147-8580e5b4d0f2?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551462147-8580e5b4d0f2?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1716,8 +1716,8 @@
       "region": "Sicily, Italy",
       "history": "Tomato-almond pesto with busiate.",
       "socialContext": "Sicilian answer to Genoese pesto.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1588060581093-56bbb45daf32?w=1200&q=80&auto=format",
+      "youtubeVideoId": "PN4xZvS2c6s",
       "ingredients": [
         {
           "id": "i1",
@@ -1750,19 +1750,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Tomato and Almond for Pasta alla Trapanese.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1588060581093-56bbb45daf32?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Busiate in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1588060581093-56bbb45daf32?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1588060581093-56bbb45daf32?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1774,8 +1774,8 @@
       "region": "Lazio, Italy",
       "history": "Gricia base with light tomato kiss.",
       "socialContext": "Home cook's bridge between white and red.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format",
+      "youtubeVideoId": "qFUuUzZNznY",
       "ingredients": [
         {
           "id": "i1",
@@ -1803,19 +1803,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Guanciale and Pecorino for Bucatini Gricia-Amatriciana.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Bucatini in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1827,8 +1827,8 @@
       "region": "Venice, Italy",
       "history": "Whole-wheat bigoli with onion-sardine sauce.",
       "socialContext": "Venetian Lent tradition.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format",
+      "youtubeVideoId": "LnRhkA8VBwU",
       "ingredients": [
         {
           "id": "i1",
@@ -1856,19 +1856,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Sardines and Onion for Bigoli in Salsa.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Bigoli in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1880,8 +1880,8 @@
       "region": "Sicily, Italy",
       "history": "Squid ink stains pasta jet black.",
       "socialContext": "Coastal drama on the plate.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80&auto=format",
+      "youtubeVideoId": "g8cCLmp02xA",
       "ingredients": [
         {
           "id": "i1",
@@ -1914,19 +1914,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Squid and Squid ink for Spaghetti al Nero di Seppia.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d31a?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1938,8 +1938,8 @@
       "region": "Tuscany, Italy",
       "history": "Forest mushroom cream with sausage.",
       "socialContext": "Autumn woods on a plate.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80&auto=format",
+      "youtubeVideoId": "iOPZIl_DkNE",
       "ingredients": [
         {
           "id": "i1",
@@ -1972,19 +1972,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Mushrooms and Sausage for Pasta alla Boscaiola.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Pappardelle in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -1996,8 +1996,8 @@
       "region": "Emilia-Romagna, Italy",
       "history": "Stuffed squares with butter-sage or tomato.",
       "socialContext": "Hand-rolled Sunday labor of love.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1589923188913-32d04ac2a9a4?w=1200&q=80&auto=format",
+      "youtubeVideoId": "jU9IxnZbUzQ",
       "ingredients": [
         {
           "id": "i1",
@@ -2030,19 +2030,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Ricotta and Spinach for Ravioli Ricotta e Spinaci.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1589923188913-32d04ac2a9a4?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Ravioli in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1589923188913-32d04ac2a9a4?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1589923188913-32d04ac2a9a4?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2054,8 +2054,8 @@
       "region": "Emilia-Romagna, Italy",
       "history": "Meat sauce without tomato—wine and milk.",
       "socialContext": "Winter Bologna alternate to red.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=1200&q=80&auto=format",
+      "youtubeVideoId": "a3ZOKlEfzMo",
       "ingredients": [
         {
           "id": "i1",
@@ -2088,19 +2088,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Beef and Pork for Pasta al Ragù Bianco.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Tagliatelle in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2112,8 +2112,8 @@
       "region": "Emilia-Romagna, Italy",
       "history": "Twisted 'priest choker' pasta with pesto.",
       "socialContext": "Hand-rolled shapes at market stalls.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format",
+      "youtubeVideoId": "cRsNjD9tqgI",
       "ingredients": [
         {
           "id": "i1",
@@ -2141,19 +2141,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Basil pesto and Parmesan for Strozzapreti al Pesto.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Strozzapreti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2165,8 +2165,8 @@
       "region": "Sicily, Italy",
       "history": "Bronte pistachio cream sauce.",
       "socialContext": "Green gold of eastern Sicily.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1595299975689-c73a1dccc9d0?w=1200&q=80&auto=format",
+      "youtubeVideoId": "dHdhr8wHPxY",
       "ingredients": [
         {
           "id": "i1",
@@ -2194,19 +2194,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Pistachio and Cream for Pasta al Pistacchio.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1595299975689-c73a1dccc9d0?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Paccheri in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1595299975689-c73a1dccc9d0?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1595299975689-c73a1dccc9d0?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2218,8 +2218,8 @@
       "region": "Campania, Italy",
       "history": "Rolled tubes stuffed and baked.",
       "socialContext": "Feast-day baked pasta.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1498576375093-f84582bb455a?w=1200&q=80&auto=format",
+      "youtubeVideoId": "fJ9rUzIMcZQ",
       "ingredients": [
         {
           "id": "i1",
@@ -2252,19 +2252,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Ricotta and Spinach for Cannelloni Ricotta e Spinaci.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1498576375093-f84582bb455a?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Cannelloni in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1498576375093-f84582bb455a?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1498576375093-f84582bb455a?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2276,8 +2276,8 @@
       "region": "Southern Italy",
       "history": "Pantry tuna tomato weeknight sauce.",
       "socialContext": "Student and fisherman's quick win.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1546549036-9a259d99d021?w=1200&q=80&auto=format",
+      "youtubeVideoId": "gQz9x8vY5k0",
       "ingredients": [
         {
           "id": "i1",
@@ -2310,19 +2310,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Tuna and Tomato for Pasta al Tonno.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1546549036-9a259d99d021?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Penne in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1546549036-9a259d99d021?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1546549036-9a259d99d021?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2334,8 +2334,8 @@
       "region": "Calabria, Italy",
       "history": "Green chili and garlic emulsion.",
       "socialContext": "Calabrian heat without red tomato.",
-      "heroImage": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1619224898541-0d8edf059c9c?w=1200&q=80&auto=format",
+      "youtubeVideoId": "hFZFjoXTLGU",
       "ingredients": [
         {
           "id": "i1",
@@ -2363,19 +2363,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Green chili and Garlic for Linguine ai Peperoncini Verdi.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1619224898541-0d8edf059c9c?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Linguine in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1619224898541-0d8edf059c9c?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1619224898541-0d8edf059c9c?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2387,8 +2387,8 @@
       "region": "Piedmont, Italy",
       "history": "Egg-rich tajarin with Alba truffle.",
       "socialContext": "Harvest season luxury in Alba.",
-      "heroImage": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format",
+      "youtubeVideoId": "kL9mN2pQrSt",
       "ingredients": [
         {
           "id": "i1",
@@ -2416,19 +2416,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare White truffle and Butter for Tajarin al Tartufo.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Tajarin in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d02616e84?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2440,8 +2440,8 @@
       "region": "Campania, Italy",
       "history": "Fried zucchini with provolone melt.",
       "socialContext": "Amalfi coast zucchini obsession.",
-      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format",
+      "youtubeVideoId": "mN0pQ3rStUv",
       "ingredients": [
         {
           "id": "i1",
@@ -2469,19 +2469,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Zucchini and Provolone for Spaghetti alla Nerano.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Spaghetti in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a58d8?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2493,8 +2493,8 @@
       "region": "Sardinia, Italy",
       "history": "Saffron gnocchetti with sausage ragù.",
       "socialContext": "Sardinian gnochi at festivals.",
-      "heroImage": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format",
+      "youtubeVideoId": "nP1qR4sTuVw",
       "ingredients": [
         {
           "id": "i1",
@@ -2527,19 +2527,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Sausage and Tomato for Malloreddus alla Campidanese.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Malloreddus in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1612874741757-456c792f42b0?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1622973536968-757fb2949bfb?w=1200&q=80&auto=format"
         }
       ]
     },
@@ -2551,8 +2551,8 @@
       "region": "Rome, Italy",
       "history": "Carbonara meets amatriciana meets gricia.",
       "socialContext": "Modern Roman mashup—decadent and viral.",
-      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80",
-      "youtubeVideoId": "8oV6wj9gQ0A",
+      "heroImage": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format",
+      "youtubeVideoId": "oQ2rS5tUvWx",
       "ingredients": [
         {
           "id": "i1",
@@ -2585,19 +2585,19 @@
           "order": 1,
           "title": "Prep sauce base",
           "body": "Prepare Guanciale and Egg for Pasta alla Zozzona.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         },
         {
           "order": 2,
           "title": "Cook pasta",
           "body": "Boil Tonnarelli in well-salted water until al dente; reserve pasta water.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         },
         {
           "order": 3,
           "title": "Finish and serve",
           "body": "Toss pasta with sauce, adding pasta water to emulsify. Serve immediately.",
-          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80"
+          "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80&auto=format"
         }
       ]
     }

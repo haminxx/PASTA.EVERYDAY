@@ -4,11 +4,18 @@ import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { CorbelSalesDashboard } from "@/components/ui/corbel-sales-dashboard";
 import { SEED_RECIPES } from "@/data/seed-recipes";
+import { pullRemoteState } from "@/lib/cloud-store";
 import { loadLocalState, saveLocalState } from "@/lib/local-store";
 
 export function HomeDashboard() {
   const router = useRouter();
-  const [state] = useState(loadLocalState);
+  const [state, setState] = useState(loadLocalState);
+
+  useEffect(() => {
+    pullRemoteState().then((remote) => {
+      if (remote) setState(remote);
+    });
+  }, []);
 
   useEffect(() => {
     saveLocalState(state);

@@ -1,10 +1,15 @@
-# Cloudflare Pages — Next.js via @cloudflare/next-on-pages
-# Docs: https://developers.cloudflare.com/pages/framework-guides/nextjs/
-
+# Cloudflare Pages (Next.js) — connect repo in dashboard or use @cloudflare/next-on-pages
 name = "pasta-everyday"
 compatibility_date = "2024-09-23"
 compatibility_flags = ["nodejs_compat"]
 
-# After `npx @cloudflare/next-on-pages`, deploy with:
-#   npx wrangler pages deploy .vercel/output/static
-# Or connect the GitHub repo in Cloudflare Dashboard → Workers & Pages → Create → Pages → Next.js
+# API Worker lives in ./worker/wrangler.toml (pasta-everyday-api + R2 pasta-everyday-data)
+# Route example (Workers & Pages → worker → Triggers): pasta-everyday-api.yourdomain.com/*
+# Or set NEXT_PUBLIC_API_URL to *.workers.dev URL after deploy.
+
+# Deploy order:
+# 1. Enable R2 in Cloudflare dashboard
+# 2. cd worker && npm i && npx wrangler r2 bucket create pasta-everyday-data
+# 3. npm run seed  (upload catalog/recipes.json)
+# 4. npm run deploy
+# 5. Deploy Pages with NEXT_PUBLIC_API_URL pointing at the Worker

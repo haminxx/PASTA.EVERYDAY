@@ -1,13 +1,24 @@
 import { NextResponse } from "next/server";
 
-/**
- * Stub for future recipe ingestion (Wikipedia, TheMealDB, curated JSON).
- * Pass ?youtube=1 to attempt YouTube search when YOUTUBE_API_KEY is set.
- */
+const API_BASE = process.env.API_URL ?? process.env.NEXT_PUBLIC_API_URL ?? "";
+
 export async function POST(request: Request) {
   const payload = await request.json().catch(() => ({}));
-  const youtubeKey = process.env.YOUTUBE_API_KEY;
 
+  if (API_BASE) {
+    try {
+      const res = await fetch(`${API_BASE.replace(/\/$/, "")}/api/v1/recipes/ingest`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      return NextResponse.json(await res.json(), { status: res.status });
+    } catch {
+      /* fall through */
+    }
+  }
+
+  const youtubeKey = process.env.YOUTUBE_API_KEY;
   let youtubeHint: string | null = null;
   if (youtubeKey && payload?.query) {
     const q = encodeURIComponent(`${payload.query} pasta recipe`);
@@ -26,7 +37,7 @@ export async function POST(request: Request) {
   return NextResponse.json({
     ok: true,
     status: "stub",
-    message: "Ingestion not enabled in MVP. Add workers or cron to populate recipes.",
+    message: "Upload curated JSON to R2 catalog/recipes.json or use Worker ingest cron.",
     youtubeVideoId: youtubeHint,
     received: payload,
   });

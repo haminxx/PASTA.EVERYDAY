@@ -1,38 +1,27 @@
 import { NextResponse } from "next/server";
-import type { PastaRecipe } from "@/lib/types";
-import { createSupabaseServerClient } from "@/lib/supabase/server";
+
+const API_BASE = process.env.API_URL ?? process.env.NEXT_PUBLIC_API_URL ?? "";
 
 export async function POST(request: Request) {
-  const body = (await request.json()) as {
-    parentId: string;
-    variant: PastaRecipe;
-    missingIngredients: string[];
-    substitutes: Record<string, string>;
-  };
+  const body = await request.json();
 
-  const supabase = createSupabaseServerClient();
-  if (!supabase) {
-    return NextResponse.json({
-      ok: true,
-      mode: "local",
-      variant: body.variant,
-    });
+  if (API_BASE) {
+    try {
+      const userId = request.headers.get("x-pasta-user-id") ?? "";
+      const res = await fetch(`${API_BASE.replace(/\/$/, "")}/api/v1/variants`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          ...(userId ? { "X-Pasta-User-Id": userId } : {}),
+        },
+        body: JSON.stringify(body),
+      });
+      const data = await res.json();
+      return NextResponse.json(data, { status: res.status });
+    } catch {
+      /* fall through */
+    }
   }
 
-  const { data, error } = await supabase
-    .from("recipe_variants")
-    .insert({
-      parent_recipe_id: body.parentId,
-      variant_payload: body.variant,
-      missing_ingredients: body.missingIngredients,
-      substitutes: body.substitutes,
-    })
-    .select()
-    .single();
-
-  if (error) {
-    return NextResponse.json({ ok: true, mode: "fallback", variant: body.variant });
-  }
-
-  return NextResponse.json({ ok: true, mode: "supabase", data });
+  return NextResponse.json({ ok: true, mode: "local", variant: body.variant });
 }

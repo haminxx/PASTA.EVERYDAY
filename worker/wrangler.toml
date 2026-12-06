@@ -1,0 +1,11 @@
+name = "pasta-everyday-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+
+[[r2_buckets]]
+binding = "PASTA_BUCKET"
+bucket_name = "pasta-everyday-data"
+preview_bucket_name = "pasta-everyday-data"
+
+[vars]
+CORS_ORIGIN = "*"

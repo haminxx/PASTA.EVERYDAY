@@ -1,15 +1,15 @@
 # Pasta Everyday
 
-Global pasta codex web app: Corbel-style dashboard, frosted-folder daily reveal, ingredient substitutions → variant recipes, step-by-step cooking with YouTube embeds, and codex unlock via photo upload.
+Global pasta codex web app: Corbel dashboard, warp carousel cook start, frosted folder reveal, cook flow, and codex unlock — backed by **Cloudflare Workers + R2** (no Supabase).
 
-## Quick start (no secrets)
+## Quick start (local, no Cloudflare)
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Seed recipes and progress use **localStorage** until Supabase env vars are set.
+Open [http://localhost:3000](http://localhost:3000). Progress uses **localStorage** until `NEXT_PUBLIC_API_URL` is set.
 
 ## Environment
 
@@ -17,55 +17,68 @@ Copy `.env.example` to `.env.local`:
 
 | Variable | Purpose |
 |----------|---------|
-| `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Browser client |
-| `SUPABASE_SERVICE_ROLE_KEY` | Server API routes (optional) |
+| `NEXT_PUBLIC_API_URL` | Worker API base (e.g. `http://localhost:8787` or production Workers URL) |
+| `API_URL` | Optional server-side override for Next.js catalog fetches |
 | `YOUTUBE_API_KEY` | Optional ingest stub video search |
 
-### Supabase setup
+Data model and R2 keys: [docs/data-model.md](docs/data-model.md).
 
-1. Create a project at [supabase.com](https://supabase.com).
-2. Run `supabase/schema.sql` in the SQL editor.
-3. **Authentication → Providers → Google**: enable Google OAuth; add redirect URLs for local and production.
-4. Ensure public storage bucket `cook-photos` exists (schema includes insert).
+## Cloudflare deploy order
+
+1. **Enable R2** in the Cloudflare dashboard (account → R2).
+2. **R2 bucket**: `pasta-everyday-data`
+   ```bash
+   cd worker && npm install
+   npx wrangler r2 bucket create pasta-everyday-data
+   npm run seed
+   ```
+3. **Worker API** (`pasta-everyday-api`):
+   ```bash
+   cd worker
+   npm run deploy
+   ```
+   Note the `*.workers.dev` URL → set as `NEXT_PUBLIC_API_URL` on Pages.
+4. **Pages** (Next.js): connect GitHub repo, build with `npm run build`, set env vars.
+5. **Same domain (optional)**: add a Worker route or custom domain so Pages and API share an origin; otherwise configure CORS via `CORS_ORIGIN` in `worker/wrangler.toml`.
+
+### Auth
+
+- MVP: `POST /api/v1/auth/session` (anonymous cookie + `X-Pasta-User-Id`).
+- Production: put **Cloudflare Access** in front of the app, or implement Google OAuth in the Worker (stub at `GET /api/v1/auth/google`).
+
+## Local Worker + R2 dev
+
+```bash
+cd worker
+npm install
+npm run dev
+```
+
+In another terminal, set `.env.local`:
+
+```
+NEXT_PUBLIC_API_URL=http://localhost:8787
+```
+
+Run `npm run dev` at the repo root. User state and photos sync to the local R2 simulator when the bucket binding is active.
 
 ## Scripts
 
-- `npm run dev` — development server
-- `npm run build` — production build
-- `npm start` — run production build locally
-
-## Deploy on Cloudflare Pages (free `*.pages.dev`)
-
-1. Push this repo to GitHub.
-2. Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → Connect Git.
-3. Build settings (Next.js):
-   - Build command: `npx @cloudflare/next-on-pages@1`
-   - Build output directory: `.vercel/output/static`
-   - Node version: 20+
-4. Add environment variables in the Pages project settings (same as `.env.example`).
-5. After deploy, your app is live at `https://<project-name>.pages.dev`.
-
-Alternatively install `@cloudflare/next-on-pages` and `wrangler`, build locally, then `npx wrangler pages deploy .vercel/output/static`.
+| Command | Where | Purpose |
+|---------|--------|---------|
+| `npm run dev` | root | Next.js dev server |
+| `npm run build` | root | Production build |
+| `npm run dev` | `worker/` | Wrangler dev (API on :8787) |
+| `npm run deploy` | `worker/` | Deploy API Worker |
+| `npm run seed` | `worker/` | Upload `data/catalog.json` → R2 |
 
 ## App routes
 
-- `/` — Dashboard (Corbel shell; **Today's pasta** → `/cook/start`)
-- `/cook/start` — **Warp Carousel** pasta picker → frosted folder → story flow (`?today=1`, `?recipe=<id>`)
-- `/cook` — Cook hub / catalog shortcuts to warp start
-- `/cook/[sessionId]/story|ingredients|steps|complete` — Full cook flow
-- `/pantry` — Pantry & shopping hints
-- `/codex` — Locked / unlocked pasta collection
+- `/` — Dashboard → **Today's pasta** → `/cook/start`
+- `/cook/start` — Warp carousel → frosted folder → cook flow
+- `/cook/[sessionId]/story|ingredients|steps|complete`
+- `/pantry`, `/codex`
 
-## API
+## Migration note
 
-- `GET /api/recipes` — List recipes (seed or Supabase)
-- `GET /api/recipes/[id]` — Single recipe
-- `POST /api/recipes/variants` — Persist variant (no-op without Supabase)
-- `POST /api/recipes/ingest` — Ingestion stub (+ optional YouTube lookup)
-
-## UI components
-
-- `src/components/ui/corbel-sales-dashboard.tsx` — Main shell (sage/mono, Pasta Everyday branding)
-- `src/components/ui/warp-carousel.tsx` — Louis Studios–style warp carousel (`WarpCarousel`, `WarpCard`, `WARP_CAROUSEL_CARDS`)
-- `src/components/ui/frosted-folder-lookbook.tsx` — Recipe reveal after carousel selection
+Supabase was removed. Former `supabase/schema.sql` is replaced by [docs/data-model.md](docs/data-model.md) and the Worker in `worker/`.

@@ -4,7 +4,8 @@ import { useParams, useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { CookLayout } from "@/components/cook-layout";
 import { Button } from "@/components/ui/button";
-import { createSupabaseBrowserClient, isSupabaseConfigured } from "@/lib/supabase/client";
+import { uploadCookPhoto } from "@/lib/cloud-store";
+import { isApiConfigured } from "@/lib/api-client";
 import { useAppState } from "@/hooks/use-app-state";
 import { unlockCodex } from "@/lib/local-store";
 import { getSessionRecipe } from "@/lib/session";
@@ -42,23 +43,13 @@ export default function CompletePage() {
 
     let photoUrl: string | undefined;
 
-    if (isSupabaseConfigured()) {
-      const supabase = createSupabaseBrowserClient();
-      if (supabase) {
-        const path = `cook-photos/${sessionId}-${Date.now()}.jpg`;
-        const { error } = await supabase.storage
-          .from("cook-photos")
-          .upload(path, file, { upsert: true });
-        if (!error) {
-          const { data: pub } = supabase.storage.from("cook-photos").getPublicUrl(path);
-          photoUrl = pub.publicUrl;
-        }
-      }
+    if (isApiConfigured()) {
+      photoUrl = (await uploadCookPhoto(sessionId, file)) ?? undefined;
     } else {
       photoUrl = URL.createObjectURL(file);
     }
 
-    setPhotoPreview(photoUrl ?? null);
+    if (photoUrl) setPhotoPreview(photoUrl);
     update((prev) => unlockCodex(prev, recipe.id, photoUrl));
     setUploading(false);
     setDone(true);
@@ -68,9 +59,9 @@ export default function CompletePage() {
     <CookLayout title="Codex unlock" step={4} totalSteps={4}>
       <p className="text-sm text-[#6b7464]">
         Upload a photo of your {recipe.name} to unlock the codex entry.
-        {!isSupabaseConfigured() && (
-          <span className="block mt-2 text-xs">
-            Demo mode: photo stored locally until Supabase is configured.
+        {!isApiConfigured() && (
+          <span className="mt-2 block text-xs">
+            Dev mode: photo stays in-browser until Worker API URL is set.
           </span>
         )}
       </p>

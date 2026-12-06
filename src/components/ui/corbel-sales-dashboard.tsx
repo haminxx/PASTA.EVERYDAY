@@ -169,9 +169,9 @@ export function CorbelSalesDashboard({
         </nav>
         <Card className="mt-auto border-[#d0dbc8] bg-white/70">
           <CardContent className="p-4">
-            <p className="text-xs font-medium">Offline-ready demo</p>
+            <p className="text-xs font-medium">Cloudflare-ready demo</p>
             <p className="mt-1 text-[11px] leading-relaxed text-[#6b7464]">
-              Connect Supabase for Google sign-in, cloud pantry, and photo uploads.
+              Set <code className="text-[10px]">NEXT_PUBLIC_API_URL</code> to sync pantry, codex, and photos via Worker + R2.
             </p>
           </CardContent>
         </Card>

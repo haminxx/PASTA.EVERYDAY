@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/recipes/[id]",
+      "regex": "^/api/recipes/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/recipes/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/cook/[sessionId]/complete",
+      "regex": "^/cook/([^/]+?)/complete(?:/)?$",
+      "routeKeys": {
+        "nxtPsessionId": "nxtPsessionId"
+      },
+      "namedRegex": "^/cook/(?<nxtPsessionId>[^/]+?)/complete(?:/)?$"
+    },
+    {
+      "page": "/cook/[sessionId]/ingredients",
+      "regex": "^/cook/([^/]+?)/ingredients(?:/)?$",
+      "routeKeys": {
+        "nxtPsessionId": "nxtPsessionId"
+      },
+      "namedRegex": "^/cook/(?<nxtPsessionId>[^/]+?)/ingredients(?:/)?$"
+    },
+    {
+      "page": "/cook/[sessionId]/steps",
+      "regex": "^/cook/([^/]+?)/steps(?:/)?$",
+      "routeKeys": {
+        "nxtPsessionId": "nxtPsessionId"
+      },
+      "namedRegex": "^/cook/(?<nxtPsessionId>[^/]+?)/steps(?:/)?$"
+    },
+    {
+      "page": "/cook/[sessionId]/story",
+      "regex": "^/cook/([^/]+?)/story(?:/)?$",
+      "routeKeys": {
+        "nxtPsessionId": "nxtPsessionId"
+      },
+      "namedRegex": "^/cook/(?<nxtPsessionId>[^/]+?)/story(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/codex",
+      "regex": "^/codex(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/codex(?:/)?$"
+    },
+    {
+      "page": "/cook",
+      "regex": "^/cook(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cook(?:/)?$"
+    },
+    {
+      "page": "/cook/start",
+      "regex": "^/cook/start(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cook/start(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/pantry",
+      "regex": "^/pantry(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/pantry(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

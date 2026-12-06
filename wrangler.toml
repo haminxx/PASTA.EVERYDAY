@@ -1,0 +1,10 @@
+# Cloudflare Pages — Next.js via @cloudflare/next-on-pages
+# Docs: https://developers.cloudflare.com/pages/framework-guides/nextjs/
+
+name = "pasta-everyday"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# After `npx @cloudflare/next-on-pages`, deploy with:
+#   npx wrangler pages deploy .vercel/output/static
+# Or connect the GitHub repo in Cloudflare Dashboard → Workers & Pages → Create → Pages → Next.js

@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/recipes/[id]/route": "app/api/recipes/[id]/route.js",
+  "/api/recipes/ingest/route": "app/api/recipes/ingest/route.js",
+  "/api/recipes/route": "app/api/recipes/route.js",
+  "/api/recipes/variants/route": "app/api/recipes/variants/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/codex/page": "app/codex/page.js",
+  "/cook/[sessionId]/complete/page": "app/cook/[sessionId]/complete/page.js",
+  "/cook/[sessionId]/ingredients/page": "app/cook/[sessionId]/ingredients/page.js",
+  "/cook/[sessionId]/steps/page": "app/cook/[sessionId]/steps/page.js",
+  "/cook/[sessionId]/story/page": "app/cook/[sessionId]/story/page.js",
+  "/cook/page": "app/cook/page.js",
+  "/page": "app/page.js",
+  "/pantry/page": "app/pantry/page.js",
+  "/cook/start/page": "app/cook/start/page.js"
+}

@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/pantry/layout,_N_T_/pantry/page,_N_T_/pantry"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/984f0390f1b4e6f917da6c8238c92a22c98bc21ba566d592aed462b3d614a6c8/$/pantry",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/pantry/page"
+    },
+    "isFallback": false
+  }
+}

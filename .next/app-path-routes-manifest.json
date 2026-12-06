@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/recipes/[id]/route": "/api/recipes/[id]",
+  "/api/recipes/ingest/route": "/api/recipes/ingest",
+  "/api/recipes/route": "/api/recipes",
+  "/api/recipes/variants/route": "/api/recipes/variants",
+  "/favicon.ico/route": "/favicon.ico",
+  "/codex/page": "/codex",
+  "/cook/[sessionId]/complete/page": "/cook/[sessionId]/complete",
+  "/cook/[sessionId]/ingredients/page": "/cook/[sessionId]/ingredients",
+  "/cook/[sessionId]/steps/page": "/cook/[sessionId]/steps",
+  "/cook/[sessionId]/story/page": "/cook/[sessionId]/story",
+  "/cook/page": "/cook",
+  "/page": "/",
+  "/pantry/page": "/pantry",
+  "/cook/start/page": "/cook/start"
+}

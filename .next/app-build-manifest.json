@@ -1,0 +1,146 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/app/_not-found/page-8b5dbb511c88e47f.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/css/0f22c4e399cffcc2.css",
+      "static/chunks/app/layout-6773b06147d65cea.js"
+    ],
+    "/api/recipes/[id]/route": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/app/api/recipes/[id]/route-a10315f5e615ffd4.js"
+    ],
+    "/api/recipes/ingest/route": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/app/api/recipes/ingest/route-a10315f5e615ffd4.js"
+    ],
+    "/api/recipes/route": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/app/api/recipes/route-a10315f5e615ffd4.js"
+    ],
+    "/api/recipes/variants/route": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/app/api/recipes/variants/route-a10315f5e615ffd4.js"
+    ],
+    "/codex/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/687-d14dbc6aed1a0e41.js",
+      "static/chunks/239-951358408401b03b.js",
+      "static/chunks/775-b6e0f0017ff2eada.js",
+      "static/chunks/app/codex/page-1551f2cd693c2c07.js"
+    ],
+    "/cook/[sessionId]/complete/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/44530001-c66b9b85a9c859ed.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/625-1819c8e3e54616b7.js",
+      "static/chunks/app/cook/[sessionId]/complete/page-6951d3b56149989b.js"
+    ],
+    "/cook/[sessionId]/ingredients/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/786-38e20d13eaa6d1f4.js",
+      "static/chunks/app/cook/[sessionId]/ingredients/page-55ee074fb4c95d46.js"
+    ],
+    "/cook/[sessionId]/steps/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/687-d14dbc6aed1a0e41.js",
+      "static/chunks/239-951358408401b03b.js",
+      "static/chunks/app/cook/[sessionId]/steps/page-72371f45c27af85d.js"
+    ],
+    "/cook/[sessionId]/story/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/687-d14dbc6aed1a0e41.js",
+      "static/chunks/239-951358408401b03b.js",
+      "static/chunks/app/cook/[sessionId]/story/page-59ab9a0cb5113b30.js"
+    ],
+    "/cook/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/687-d14dbc6aed1a0e41.js",
+      "static/chunks/775-b6e0f0017ff2eada.js",
+      "static/chunks/app/cook/page-af11d6c68168ae22.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/687-d14dbc6aed1a0e41.js",
+      "static/chunks/775-b6e0f0017ff2eada.js",
+      "static/chunks/app/page-b88daccddfbad451.js"
+    ],
+    "/pantry/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/687-d14dbc6aed1a0e41.js",
+      "static/chunks/786-38e20d13eaa6d1f4.js",
+      "static/chunks/775-b6e0f0017ff2eada.js",
+      "static/chunks/app/pantry/page-f94c3e1143d85c4f.js"
+    ],
+    "/cook/start/layout": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/app/cook/start/layout-a10315f5e615ffd4.js"
+    ],
+    "/cook/start/page": [
+      "static/chunks/webpack-d8ceefbfa78dedcd.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-d51a43de5c7c433b.js",
+      "static/chunks/134-879bb5ce955d23c3.js",
+      "static/chunks/687-d14dbc6aed1a0e41.js",
+      "static/chunks/239-951358408401b03b.js",
+      "static/chunks/386-237415cbad994c4e.js",
+      "static/chunks/app/cook/start/page-0f703fea36d3cc6f.js"
+    ]
+  }
+}

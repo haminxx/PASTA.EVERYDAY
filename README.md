@@ -1,17 +1,26 @@
 # Pasta Everyday
 
-Global pasta codex web app: Corbel dashboard, warp carousel cook start, frosted folder reveal, cook flow, and codex unlock — backed by **Cloudflare Workers + KV** (R2 when enabled).
+Global pasta codex web app: Corbel dashboard, warp carousel cook start, frosted folder reveal, cook flow, and codex unlock — backed by **Cloudflare Workers** with **R2** (`pasta-everyday-data`) and KV fallback.
 
 ## Production (Cloudflare)
 
+**Primary app URL:** https://pasta-everyday-web.wildkid123456.workers.dev
+
 | Service | URL |
 |---------|-----|
-| **API (live)** | https://pasta-everyday-api.wildkid123456.workers.dev |
-| **App (Pages)** | https://pasta-everyday.pages.dev — create/connect in [Cloudflare Pages](https://dash.cloudflare.com/) (see below) |
+| **App** | https://pasta-everyday-web.wildkid123456.workers.dev |
+| **API** | https://pasta-everyday-api.wildkid123456.workers.dev |
 
-Health check: `GET https://pasta-everyday-api.wildkid123456.workers.dev/api/v1/health`
+**Health & API (what the browser uses)**
 
-Catalog is seeded automatically on first read into **KV** (`pasta-everyday-kv`) until R2 is enabled.
+- `GET https://pasta-everyday-api.wildkid123456.workers.dev/api/v1/health`
+- Catalog: `GET https://pasta-everyday-api.wildkid123456.workers.dev/api/v1/catalog`
+
+The production UI is built with `npm run pages:build:prod`, which sets `NEXT_PUBLIC_API_URL` so the browser calls the API worker directly (CORS via `CORS_ORIGIN` on `pasta-everyday-api`). Cloudflare’s `*.workers.dev` hostname blocks many same-origin `/api/v1` paths, so same-origin proxying is not used there.
+
+For a custom domain or Pages URL, you can use Next rewrites (`NEXT_PUBLIC_API_PROXY=true`) and optional Worker routes so `/api/v1/*` shares the app origin.
+
+Catalog is stored in R2 at `catalog/recipes.json` (seeded via `cd worker && npm run seed`).
 
 ## Quick start (local, no Cloudflare)
 

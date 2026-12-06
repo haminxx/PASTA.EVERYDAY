@@ -1,6 +1,21 @@
 import { getUserId } from "@/lib/user-id";
 
-/** Browser: same-origin `/api/v1` via Next rewrite when proxy enabled. */
+/** Public edge path (`*.workers.dev` blocks `/api/v1`, `/v1`, `/p1`, `/pe/`, `/pastaedge/`, etc.). */
+export const API_V1_PREFIX = "/corbel-api";
+
+function publicApiPath(path: string): string {
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  // Production on *.workers.dev: call the API host directly (CORS); path proxy is unreliable on workers.dev.
+  if (typeof window !== "undefined" && process.env.NEXT_PUBLIC_API_URL) {
+    return normalized;
+  }
+  if (normalized.startsWith("/api/v1")) {
+    return `${API_V1_PREFIX}${normalized.slice("/api/v1".length)}`;
+  }
+  return normalized;
+}
+
+/** Browser: same-origin `/pasta-api/v1` via rewrite when proxy enabled. */
 export function getApiBase(): string {
   if (typeof window !== "undefined") {
     const explicit = process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "");
@@ -27,7 +42,7 @@ export function isApiConfigured(): boolean {
 
 export async function apiFetch(path: string, init: RequestInit = {}) {
   const base = getApiBase();
-  const url = `${base}${path.startsWith("/") ? path : `/${path}`}`;
+  const url = `${base}${publicApiPath(path)}`;
 
   const headers = new Headers(init.headers);
   if (!headers.has("Content-Type") && init.body && !(init.body instanceof FormData)) {

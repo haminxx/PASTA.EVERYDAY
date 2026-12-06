@@ -7,6 +7,7 @@ import React, {
   useRef,
   useState,
 } from "react";
+import { motion } from "motion/react";
 import type { WarpCard } from "@/lib/warp-types";
 import { WARP_CAROUSEL_CARDS as PASTA_WARP_CARDS } from "@/lib/warp-pasta-cards";
 
@@ -193,9 +194,13 @@ function WarpCardView({
 }) {
   const titleLines = card.title.split("\n");
   return (
-    <article
+    <motion.article
       className="overflow-hidden rounded-2xl border border-white/15 shadow-2xl"
       style={meshBackground(card.mesh)}
+      layout
+      animate={active ? { scale: 1, y: 0 } : { scale: 0.94, y: 6 }}
+      transition={{ type: "spring", stiffness: 280, damping: 26 }}
+      whileHover={active ? { scale: 1.02 } : undefined}
     >
       <div className="p-6 pb-4">
         <div className="flex items-start justify-between gap-2">
@@ -232,6 +237,6 @@ function WarpCardView({
       >
         {card.footer}
       </div>
-    </article>
+    </motion.article>
   );
 }

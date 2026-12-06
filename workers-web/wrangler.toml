@@ -1,0 +1,16 @@
+name = "pasta-everyday"
+main = "../.vercel/output/static/_worker.js/index.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "../.vercel/output/static"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+html_handling = "auto-trailing-slash"
+
+[vars]
+NODE_ENV = "production"
+NEXT_PUBLIC_API_PROXY = "true"
+API_URL = "https://pasta-everyday-api.wildkid123456.workers.dev"

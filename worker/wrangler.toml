@@ -7,14 +7,13 @@ workers_dev = true
 binding = "PASTA_KV"
 id = "24401b6b8c7c4301b95546d459144f1e"
 
-# Enable R2 in dashboard, create pasta-everyday-data, then uncomment:
-# [[r2_buckets]]
-# binding = "PASTA_BUCKET"
-# bucket_name = "pasta-everyday-data"
+[[r2_buckets]]
+binding = "PASTA_BUCKET"
+bucket_name = "pasta-everyday-data"
 
 [vars]
-CORS_ORIGIN = "https://pasta-everyday.pages.dev"
-FRONTEND_URL = "https://pasta-everyday.pages.dev"
+CORS_ORIGIN = "https://pasta-everyday.wildkid123456.workers.dev"
+FRONTEND_URL = "https://pasta-everyday.wildkid123456.workers.dev"
 COOKIE_SECURE = "true"
 
 # Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET

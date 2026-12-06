@@ -79,26 +79,27 @@ function KpiCard({
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay, duration: 0.35 }}
     >
-      <Card className="overflow-hidden">
+      <Card className="overflow-hidden border-[#3d3530] bg-[#221e1a]/90 shadow-lg shadow-black/20">
         <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2">
           <div>
-            <CardDescription className="font-mono text-[10px] uppercase tracking-widest text-[#7a8575]">
+            <CardDescription className="font-mono text-[10px] uppercase tracking-widest text-[#a89885]">
               {titleKo}
             </CardDescription>
-            <CardTitle className="text-sm font-medium">{title}</CardTitle>
+            <CardTitle className="text-sm font-medium text-[#f0ebe3]">{title}</CardTitle>
           </div>
           <motion.div
-            className="rounded-lg bg-[#e8ede3] p-2 text-[#5c6b52]"
-            whileHover={{ rotate: 6, scale: 1.05 }}
+            className="rounded-lg bg-[#c4956a]/20 p-2 text-[#e8b88a]"
+            whileHover={{ rotate: 6, scale: 1.08 }}
+            transition={{ type: "spring", stiffness: 400, damping: 12 }}
           >
             <Icon className="h-4 w-4" />
           </motion.div>
         </CardHeader>
         <CardContent>
-          <div className="font-mono text-2xl font-semibold tracking-tight text-[#2d3328]">
+          <div className="font-mono text-2xl font-semibold tracking-tight text-[#f5efe6]">
             {value}
           </div>
-          <p className="mt-1 text-xs text-[#6b7464]">{sub}</p>
+          <p className="mt-1 text-xs text-[#9a8f82]">{sub}</p>
         </CardContent>
       </Card>
     </motion.div>
@@ -128,18 +129,23 @@ export function CorbelSalesDashboard({
   );
 
   return (
-    <div className="flex min-h-screen bg-[#f4f6f1] text-[#2d3328]">
-      <aside className="hidden w-64 flex-shrink-0 border-r border-[#d8e0d2] bg-[#eef2ea] p-4 md:flex md:flex-col">
+    <motion.div
+      className="flex min-h-screen bg-[#12100e] text-[#f0ebe3]"
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.4 }}
+    >
+      <aside className="hidden w-64 flex-shrink-0 border-r border-[#2d2820] bg-[#1a1612] p-4 md:flex md:flex-col">
         <div className="mb-8 flex items-center gap-2 px-2">
           <motion.div
-            className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#5c6b52] text-white"
+            className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-[#c4956a] to-[#8b5e34] text-[#1a1410]"
             whileHover={{ scale: 1.05 }}
           >
             <UtensilsCrossed className="h-5 w-5" />
           </motion.div>
           <div>
             <p className="text-sm font-semibold leading-tight">{storeName}</p>
-            <p className="font-mono text-[10px] uppercase tracking-wider text-[#7a8575]">
+            <p className="font-mono text-[10px] uppercase tracking-wider text-[#a89885]">
               Global Pasta Codex
             </p>
           </div>
@@ -155,24 +161,24 @@ export function CorbelSalesDashboard({
                 className={cn(
                   "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors",
                   active
-                    ? "bg-white font-medium text-[#3d4a36] shadow-sm"
-                    : "text-[#5a6354] hover:bg-white/60"
+                    ? "bg-[#2d2820] font-medium text-[#f5efe6] shadow-sm ring-1 ring-[#c4956a]/30"
+                    : "text-[#b0a596] hover:bg-[#221e1a]/80"
                 )}
               >
                 <Icon className="h-4 w-4 opacity-80" />
                 <span>{item.label}</span>
-                <span className="ml-auto font-mono text-[10px] text-[#8a9484]">
+                <span className="ml-auto font-mono text-[10px] text-[#8a7f72]">
                   {item.labelKo}
                 </span>
               </Link>
             );
           })}
         </nav>
-        <Card className="mt-auto border-[#d0dbc8] bg-white/70">
+        <Card className="mt-auto border-[#3d3530] bg-[#221e1a]/80">
           <CardContent className="space-y-3 p-4">
             <p className="text-xs font-medium">Account · 계정</p>
-            <GoogleAuthBar />
-            <p className="text-[11px] leading-relaxed text-[#6b7464]">
+            <GoogleAuthBar dark />
+            <p className="text-[11px] leading-relaxed text-[#9a8f82]">
               Sign in with Google to sync pantry, codex, and photos to R2.
             </p>
           </CardContent>
@@ -180,7 +186,7 @@ export function CorbelSalesDashboard({
       </aside>
 
       <main className="flex flex-1 flex-col">
-        <header className="sticky top-0 z-20 border-b border-[#d8e0d2] bg-[#f4f6f1]/90 px-4 py-4 backdrop-blur-md md:px-8">
+        <header className="sticky top-0 z-20 border-b border-[#2d2820] bg-[#12100e]/85 px-4 py-4 backdrop-blur-md md:px-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <div>
               <motion.h1
@@ -190,17 +196,17 @@ export function CorbelSalesDashboard({
               >
                 {storeName} Dashboard
               </motion.h1>
-              <p className="text-sm text-[#6b7464]">
+              <p className="text-sm text-[#9a8f82]">
                 Pantry · shopping · codex progress · start cooking
               </p>
             </div>
             <div className="flex flex-wrap items-center justify-end gap-2">
-              <GoogleAuthBar compact />
+              <GoogleAuthBar compact dark />
               <div className="relative hidden max-w-xs flex-1 sm:block">
-                <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#8a9484]" />
+                <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#8a7f72]" />
                 <input
                   placeholder="Search pasta codex…"
-                  className="h-10 w-full rounded-lg border border-[#d0d9ca] bg-white pl-9 pr-3 text-sm outline-none focus:ring-2 focus:ring-[#9caf88]"
+                  className="h-10 w-full rounded-lg border border-[#3d3530] bg-[#1a1612] pl-9 pr-3 text-sm text-[#f0ebe3] outline-none focus:ring-2 focus:ring-[#c4956a]/50"
                 />
               </div>
               <Button onClick={onStartToday} className="shrink-0">
@@ -248,22 +254,22 @@ export function CorbelSalesDashboard({
           </div>
 
           <div className="grid gap-6 lg:grid-cols-3">
-            <Card className="lg:col-span-2">
+            <Card className="lg:col-span-2 border-[#3d3530] bg-[#221e1a]/90">
               <CardHeader>
-                <CardTitle>Codex progress</CardTitle>
-                <CardDescription>
+                <CardTitle className="text-[#f0ebe3]">Codex progress</CardTitle>
+                <CardDescription className="text-[#9a8f82]">
                   Collect regions by cooking and uploading your plate photo.
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-center justify-between text-sm">
-                  <span className="text-[#6b7464]">Unlock progress</span>
+                  <span className="text-[#9a8f82]">Unlock progress</span>
                   <span className="font-mono font-medium">{codexPct}%</span>
                 </div>
-                <Progress value={codexPct} />
+                <Progress value={codexPct} className="bg-[#2d2820]" />
                 <div className="grid gap-3 sm:grid-cols-2">
                   <div>
-                    <p className="mb-2 text-xs font-medium uppercase tracking-wide text-[#7a8575]">
+                    <p className="mb-2 text-xs font-medium uppercase tracking-wide text-[#a89885]">
                       Unlocked
                     </p>
                     <ul className="space-y-2">
@@ -271,29 +277,34 @@ export function CorbelSalesDashboard({
                         unlockedRows.map((row) => (
                           <li
                             key={row.id}
-                            className="flex items-center justify-between rounded-lg border border-[#d4e8c8] bg-[#f7faf5] px-3 py-2 text-sm"
+                            className="flex items-center justify-between rounded-lg border border-[#3d5a40] bg-[#1a2218] px-3 py-2 text-sm"
                           >
                             <span>{row.name}</span>
                             <Badge variant="success">Open</Badge>
                           </li>
                         ))
                       ) : (
-                        <li className="text-sm text-[#8a9484]">Cook your first pasta to unlock.</li>
+                        <li className="text-sm text-[#8a7f72]">Cook your first pasta to unlock.</li>
                       )}
                     </ul>
                   </div>
                   <div>
-                    <p className="mb-2 text-xs font-medium uppercase tracking-wide text-[#7a8575]">
+                    <p className="mb-2 text-xs font-medium uppercase tracking-wide text-[#a89885]">
                       Next to discover
                     </p>
                     <ul className="space-y-2">
                       {lockedRows.map((row) => (
                         <li
                           key={row.id}
-                          className="flex items-center justify-between rounded-lg border border-dashed border-[#d0d9ca] px-3 py-2 text-sm text-[#6b7464]"
+                          className="flex items-center justify-between rounded-lg border border-dashed border-[#3d3530] px-3 py-2 text-sm text-[#9a8f82]"
                         >
                           <span>{row.name}</span>
-                          <Badge variant="muted">Locked</Badge>
+                          <Badge
+                            variant="muted"
+                            className="border-[#3d3530] bg-[#1a1612] text-[#9a8f82]"
+                          >
+                            Locked
+                          </Badge>
                         </li>
                       ))}
                     </ul>
@@ -302,13 +313,15 @@ export function CorbelSalesDashboard({
               </CardContent>
             </Card>
 
-            <Card>
+            <Card className="border-[#3d3530] bg-[#221e1a]/90">
               <CardHeader>
-                <CardTitle className="flex items-center gap-2">
+                <CardTitle className="flex items-center gap-2 text-[#f0ebe3]">
                   <ShoppingBasket className="h-4 w-4" />
                   Shopping list
                 </CardTitle>
-                <CardDescription>From unchecked pantry staples</CardDescription>
+                <CardDescription className="text-[#9a8f82]">
+                  From unchecked pantry staples
+                </CardDescription>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2">
@@ -316,31 +329,40 @@ export function CorbelSalesDashboard({
                     shoppingPreview.map((item) => (
                       <li
                         key={item}
-                        className="rounded-md border border-[#e0e8da] bg-[#fafbf8] px-3 py-2 text-sm"
+                        className="rounded-md border border-[#3d3530] bg-[#1a1612] px-3 py-2 text-sm"
                       >
                         {item}
                       </li>
                     ))
                   ) : (
-                    <li className="text-sm text-[#8a9484]">Pantry looks stocked.</li>
+                    <li className="text-sm text-[#8a7f72]">Pantry looks stocked.</li>
                   )}
                 </ul>
-                <Button variant="secondary" className="mt-4 w-full" asChild>
+                <Button
+                  variant="secondary"
+                  className="mt-4 w-full border border-[#3d3530] bg-[#2d2820] text-[#f0ebe3] hover:bg-[#3d3530]"
+                  asChild
+                >
                   <Link href="/pantry">Manage pantry</Link>
                 </Button>
               </CardContent>
             </Card>
           </div>
 
-          <Card>
+          <Card className="border-[#3d3530] bg-[#221e1a]/90">
             <CardHeader className="flex flex-row items-center justify-between">
               <div>
-                <CardTitle>Start cooking</CardTitle>
-                <CardDescription>
+                <CardTitle className="text-[#f0ebe3]">Start cooking</CardTitle>
+                <CardDescription className="text-[#9a8f82]">
                   Random or sequenced pasta from the catalog → story → ingredients → steps.
                 </CardDescription>
               </div>
-              <Button variant="outline" onClick={onQuickCook} asChild>
+              <Button
+                variant="outline"
+                className="border-[#3d3530] bg-transparent text-[#f0ebe3] hover:bg-[#221e1a]"
+                onClick={onQuickCook}
+                asChild
+              >
                 <Link href="/cook/start">
                   <Play className="h-4 w-4" />
                   Open cook start
@@ -353,10 +375,11 @@ export function CorbelSalesDashboard({
                   (step, i) => (
                     <motion.div
                       key={step}
-                      className="rounded-xl border border-[#dde5d6] bg-gradient-to-br from-white to-[#eef2ea] p-4"
-                      whileHover={{ y: -2 }}
+                      className="rounded-xl border border-[#3d3530] bg-gradient-to-br from-[#2a241f] to-[#1a1612] p-4"
+                      whileHover={{ y: -4, scale: 1.02 }}
+                      transition={{ type: "spring", stiffness: 320, damping: 22 }}
                     >
-                      <p className="font-mono text-[10px] text-[#8a9484]">0{i + 1}</p>
+                      <p className="font-mono text-[10px] text-[#c4956a]">0{i + 1}</p>
                       <p className="mt-1 text-sm font-medium">{step}</p>
                     </motion.div>
                   )
@@ -366,6 +389,6 @@ export function CorbelSalesDashboard({
           </Card>
         </div>
       </main>
-    </div>
+    </motion.div>
   );
 }

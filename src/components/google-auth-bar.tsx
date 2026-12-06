@@ -5,13 +5,13 @@ import { LogIn, LogOut } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/use-auth";
 
-export function GoogleAuthBar({ compact }: { compact?: boolean }) {
+export function GoogleAuthBar({ compact, dark }: { compact?: boolean; dark?: boolean }) {
   const { user, loading, apiEnabled, isAuthenticated, signInWithGoogle, signOut } =
     useAuth();
 
   if (!apiEnabled) {
     return (
-      <p className="text-[11px] text-[#6b7464]">
+      <p className={dark ? "text-[11px] text-[#9a8f82]" : "text-[11px] text-[#6b7464]"}>
         Demo mode · local only. Enable API proxy for Google sync.
       </p>
     );
@@ -23,7 +23,15 @@ export function GoogleAuthBar({ compact }: { compact?: boolean }) {
 
   if (isAuthenticated && user) {
     return (
-      <div className={`flex items-center gap-2 ${compact ? "" : "rounded-lg border border-[#dde5d6] bg-white px-2 py-1"}`}>
+      <div
+        className={`flex items-center gap-2 ${
+          compact
+            ? ""
+            : dark
+              ? "rounded-lg border border-[#3d3530] bg-[#1a1612] px-2 py-1"
+              : "rounded-lg border border-[#dde5d6] bg-white px-2 py-1"
+        }`}
+      >
         {user.picture ? (
           <Image
             src={user.picture}
@@ -53,7 +61,16 @@ export function GoogleAuthBar({ compact }: { compact?: boolean }) {
   }
 
   return (
-    <Button variant="outline" size="sm" onClick={() => signInWithGoogle()} className="gap-2 bg-white">
+    <Button
+      variant="outline"
+      size="sm"
+      onClick={() => signInWithGoogle()}
+      className={
+        dark
+          ? "gap-2 border-[#3d3530] bg-[#1a1612] text-[#f0ebe3] hover:bg-[#221e1a]"
+          : "gap-2 bg-white"
+      }
+    >
       <LogIn className="h-4 w-4" />
       Continue with Google
     </Button>

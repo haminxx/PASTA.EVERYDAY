@@ -8,7 +8,7 @@
     "seed": "wrangler r2 object put pasta-everyday-data/catalog/recipes.json --file=../data/catalog.json"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20250214.0",
+    "@cloudflare/workers-types": "^5.20261201.1",
     "typescript": "^5",
     "wrangler": "^4.24.0"
   }

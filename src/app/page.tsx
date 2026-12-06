@@ -1,5 +1,5 @@
-import { HomeDashboard } from "@/components/home-dashboard";
+import { HomeOrbitView } from "@/components/home-orbit-view";
 
 export default function HomePage() {
-  return <HomeDashboard />;
+  return <HomeOrbitView />;
 }

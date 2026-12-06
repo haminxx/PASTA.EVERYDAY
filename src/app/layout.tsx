@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { AppLayoutProviders } from "@/components/app-layout-providers";
 import "./globals.css";
 
 export const runtime = "edge";
@@ -29,7 +30,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <AppLayoutProviders>{children}</AppLayoutProviders>
       </body>
     </html>
   );

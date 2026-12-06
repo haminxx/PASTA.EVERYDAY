@@ -5,6 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { useCallback, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { FrostedFolderLookbook } from "@/components/ui/frosted-folder-lookbook";
+import { buildLookbookSheetsFromRecipe } from "@/lib/lookbook-from-recipe";
 import { Button } from "@/components/ui/button";
 import { WarpCarousel } from "@/components/ui/warp-carousel";
 import {
@@ -94,22 +95,16 @@ export function CookStartStage({
   const sheets = useMemo(() => {
     const r = selectedRecipe ?? frontRecipe;
     if (!r) return [];
-    return [
-      {
-        id: r.id,
-        title: r.name,
-        subtitle: `${r.region} · ${r.slug}`,
-        imageUrl: r.heroImage,
-      },
-    ];
+    return buildLookbookSheetsFromRecipe(r);
   }, [selectedRecipe, frontRecipe]);
 
   return (
     <div className="min-h-screen bg-[#14110f] text-white">
       <header className="flex items-center gap-3 border-b border-white/10 px-4 py-4 md:px-8">
-        <Button variant="ghost" size="icon" className="text-white hover:bg-white/10" asChild>
+        <Button variant="ghost" size="sm" className="gap-2 text-white hover:bg-white/10" asChild>
           <Link href="/">
             <ArrowLeft className="h-4 w-4" />
+            Back to menu
           </Link>
         </Button>
         <div>

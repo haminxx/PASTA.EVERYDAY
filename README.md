@@ -1,6 +1,17 @@
 # Pasta Everyday
 
-Global pasta codex web app: Corbel dashboard, warp carousel cook start, frosted folder reveal, cook flow, and codex unlock — backed by **Cloudflare Workers + R2** (no Supabase).
+Global pasta codex web app: Corbel dashboard, warp carousel cook start, frosted folder reveal, cook flow, and codex unlock — backed by **Cloudflare Workers + KV** (R2 when enabled).
+
+## Production (Cloudflare)
+
+| Service | URL |
+|---------|-----|
+| **API (live)** | https://pasta-everyday-api.wildkid123456.workers.dev |
+| **App (Pages)** | https://pasta-everyday.pages.dev — create/connect in [Cloudflare Pages](https://dash.cloudflare.com/) (see below) |
+
+Health check: `GET https://pasta-everyday-api.wildkid123456.workers.dev/api/v1/health`
+
+Catalog is seeded automatically on first read into **KV** (`pasta-everyday-kv`) until R2 is enabled.
 
 ## Quick start (local, no Cloudflare)
 
@@ -28,7 +39,26 @@ Data model and R2 keys: [docs/data-model.md](docs/data-model.md).
 
 ## Cloudflare deploy order
 
-1. **Enable R2** in the Cloudflare dashboard (account → R2).
+### Pages (Next.js UI)
+
+1. In **Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect Git**, choose `haminxx/PASTA.EVERYDAY`, production branch `main`.
+2. **Build command:** `npm ci --legacy-peer-deps && npm run build && npx @cloudflare/next-on-pages@1`
+3. **Build output directory:** `.vercel/output/static`
+4. **Environment variables (production):**
+
+   | Name | Value |
+   |------|--------|
+   | `NODE_VERSION` | `20` |
+   | `NEXT_PUBLIC_API_PROXY` | `true` |
+   | `API_URL` | `https://pasta-everyday-api.wildkid123456.workers.dev` |
+
+5. Optional single-hostname API: add a **Worker route** `pasta-everyday.pages.dev/api/v1/*` → Worker `pasta-everyday-api`, then set `API_URL` to `https://pasta-everyday.pages.dev` for same-origin cookies.
+
+Cursor’s Cloudflare MCP connection needs **`page.write`** scope to create Pages projects via API; without it, use the dashboard steps above.
+
+### Worker + storage
+
+1. **Enable R2** in the Cloudflare dashboard (account → R2) when you want object storage instead of KV-only.
 2. **R2 bucket**: `pasta-everyday-data`
    ```bash
    cd worker && npm install

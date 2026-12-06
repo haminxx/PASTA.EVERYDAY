@@ -1,0 +1,10 @@
+# Cloudflare Pages (Git-connected) build settings for PASTA.EVERYDAY
+name = "pasta-everyday"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# Pages reads build config from the dashboard or from this file when using `wrangler pages deploy`.
+pages_build_output_dir = ".vercel/output/static"
+
+[vars]
+NODE_VERSION = "20"

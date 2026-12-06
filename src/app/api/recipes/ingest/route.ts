@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 
+export const runtime = "edge";
+
 const API_BASE = process.env.API_URL ?? process.env.NEXT_PUBLIC_API_URL ?? "";
 
 export async function POST(request: Request) {

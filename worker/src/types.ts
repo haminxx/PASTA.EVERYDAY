@@ -17,5 +17,10 @@ export type LocalAppState = {
 export type Env = {
   PASTA_BUCKET: R2Bucket;
   CORS_ORIGIN?: string;
+  COOKIE_SECURE?: string;
   SESSION_SECRET?: string;
+  GOOGLE_CLIENT_ID?: string;
+  GOOGLE_CLIENT_SECRET?: string;
+  FRONTEND_URL?: string;
+  OAUTH_REDIRECT_URI?: string;
 };

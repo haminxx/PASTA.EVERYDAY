@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Progress uses **localStorage** until `NEXT_PUBLIC_API_URL` is set.
+Open [http://localhost:3000](http://localhost:3000). Without Google sign-in, progress stays in **localStorage** (demo).
 
 ## Environment
 
@@ -17,9 +17,12 @@ Copy `.env.example` to `.env.local`:
 
 | Variable | Purpose |
 |----------|---------|
-| `NEXT_PUBLIC_API_URL` | Worker API base (e.g. `http://localhost:8787` or production Workers URL) |
-| `API_URL` | Optional server-side override for Next.js catalog fetches |
+| `NEXT_PUBLIC_API_PROXY` | `true` — proxy `/api/v1/*` to Worker via Next rewrites (recommended local) |
+| `API_URL` | Worker origin for rewrites / SSR (e.g. `http://127.0.0.1:8787`) |
+| `NEXT_PUBLIC_API_URL` | Optional direct Worker URL (cross-origin; prefer same-origin routes in prod) |
 | `YOUTUBE_API_KEY` | Optional ingest stub video search |
+
+Worker secrets via `wrangler secret put`: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `SESSION_SECRET`.
 
 Data model and R2 keys: [docs/data-model.md](docs/data-model.md).
 
@@ -41,26 +44,49 @@ Data model and R2 keys: [docs/data-model.md](docs/data-model.md).
 4. **Pages** (Next.js): connect GitHub repo, build with `npm run build`, set env vars.
 5. **Same domain (optional)**: add a Worker route or custom domain so Pages and API share an origin; otherwise configure CORS via `CORS_ORIGIN` in `worker/wrangler.toml`.
 
-### Auth
+### Google OAuth (sign-in UI)
 
-- MVP: `POST /api/v1/auth/session` (anonymous cookie + `X-Pasta-User-Id`).
-- Production: put **Cloudflare Access** in front of the app, or implement Google OAuth in the Worker (stub at `GET /api/v1/auth/google`).
+1. [Google Cloud Console](https://console.cloud.google.com/) → APIs & Services → **Credentials** → **OAuth client ID** (Web application).
+2. **Authorized redirect URIs** (add every environment you use):
 
-## Local Worker + R2 dev
+   | Environment | Redirect URI |
+   |-------------|----------------|
+   | Local (proxy, recommended) | `http://localhost:3000/api/v1/auth/google/callback` |
+   | Local (Worker only) | `http://127.0.0.1:8787/api/v1/auth/google/callback` |
+   | Production (custom domain) | `https://<your-domain>/api/v1/auth/google/callback` |
+   | Production (workers.dev) | `https://pasta-everyday-api.<subdomain>.workers.dev/api/v1/auth/google/callback` |
+
+3. Set secrets on the Worker:
+   ```bash
+   cd worker
+   npx wrangler secret put GOOGLE_CLIENT_ID
+   npx wrangler secret put GOOGLE_CLIENT_SECRET
+   npx wrangler secret put SESSION_SECRET
+   ```
+4. Optional vars in `worker/wrangler.toml` or dashboard: `FRONTEND_URL` (e.g. `http://localhost:3000`), `COOKIE_SECURE=true` in production.
+
+**Worker routes:** `GET /api/v1/auth/google` → Google → `GET /api/v1/auth/google/callback` → `pasta_session` cookie → `GET /api/v1/auth/me`, `POST /api/v1/auth/logout`.
+
+Google `sub` maps to R2 user id `google_<sub>` under `users/{id}/`.
+
+## Local Google login test
+
+Terminal 1 — Worker API:
 
 ```bash
-cd worker
-npm install
+cd worker && npm run dev
+```
+
+Terminal 2 — Next.js (proxy to Worker):
+
+```bash
+# .env.local
+NEXT_PUBLIC_API_PROXY=true
+API_URL=http://127.0.0.1:8787
 npm run dev
 ```
 
-In another terminal, set `.env.local`:
-
-```
-NEXT_PUBLIC_API_URL=http://localhost:8787
-```
-
-Run `npm run dev` at the repo root. User state and photos sync to the local R2 simulator when the bucket binding is active.
+Click **Continue with Google** on the dashboard. After redirect, pantry/codex sync to R2 when signed in.
 
 ## Scripts
 

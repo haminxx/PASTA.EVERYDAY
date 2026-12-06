@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { useAppState } from "@/hooks/use-app-state";
+import { apiFetch, isApiConfigured } from "@/lib/api-client";
 import { createVariantRecipe } from "@/lib/local-store";
 import { getSessionRecipe } from "@/lib/session";
 export default function IngredientsPage() {
@@ -52,19 +53,20 @@ export default function IngredientsPage() {
       nextRecipes = [...state.recipes, variant];
       recipeId = variant.id;
 
-      try {
-        await fetch("/api/recipes/variants", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            parentId: recipe.id,
-            variant,
-            missingIngredients: missing.map((m) => m.name),
-            substitutes,
-          }),
-        });
-      } catch {
-        /* offline ok */
+      if (isApiConfigured()) {
+        try {
+          await apiFetch("/api/v1/variants", {
+            method: "POST",
+            body: JSON.stringify({
+              parentId: recipe.id,
+              variant,
+              missingIngredients: missing.map((m) => m.name),
+              substitutes,
+            }),
+          });
+        } catch {
+          /* offline ok */
+        }
       }
     }
 

@@ -1,3 +1,10 @@
+import {
+  clearSessionCookie,
+  getSessionToken,
+  handleGoogleCallback,
+  openSession,
+  startGoogleOAuth,
+} from "./auth";
 import type { Env, LocalAppState } from "./types";
 import seedCatalog from "./seed-catalog.json";
 
@@ -21,12 +28,19 @@ function json(data: unknown, init: ResponseInit = {}, origin: string | null, env
   return new Response(JSON.stringify(data), { ...init, headers });
 }
 
-function getUserId(request: Request): string {
+async function resolveUser(request: Request, env: Env) {
+  const session = await openSession(getSessionToken(request), env);
+  if (session) return { userId: session.userId, user: session, mode: "google" as const };
+
   const header = request.headers.get("X-Pasta-User-Id");
-  if (header && /^[a-zA-Z0-9_-]{8,64}$/.test(header)) return header;
-  const cookie = request.headers.get("Cookie")?.match(/pasta_uid=([^;]+)/)?.[1];
-  if (cookie && /^[a-zA-Z0-9_-]{8,64}$/.test(cookie)) return cookie;
-  return "";
+  if (header && /^[a-zA-Z0-9_-]{8,64}$/.test(header)) {
+    return { userId: header, user: null, mode: "anonymous" as const };
+  }
+  const legacy = request.headers.get("Cookie")?.match(/pasta_uid=([^;]+)/)?.[1];
+  if (legacy && /^[a-zA-Z0-9_-]{8,64}$/.test(legacy)) {
+    return { userId: legacy, user: null, mode: "anonymous" as const };
+  }
+  return { userId: "", user: null, mode: "none" as const };
 }
 
 function userStateKey(userId: string) {
@@ -73,6 +87,28 @@ export default {
         return json({ ok: true, service: "pasta-everyday-api" }, {}, origin, env);
       }
 
+      if (url.pathname === "/api/v1/auth/google" && request.method === "GET") {
+        return startGoogleOAuth(request, env);
+      }
+
+      if (url.pathname === "/api/v1/auth/google/callback" && request.method === "GET") {
+        return handleGoogleCallback(request, env);
+      }
+
+      if (url.pathname === "/api/v1/auth/me" && request.method === "GET") {
+        const session = await openSession(getSessionToken(request), env);
+        if (!session) {
+          return json({ authenticated: false, user: null }, {}, origin, env);
+        }
+        return json({ authenticated: true, user: session }, {}, origin, env);
+      }
+
+      if (url.pathname === "/api/v1/auth/logout" && request.method === "POST") {
+        const headers = new Headers(corsHeaders(origin, env));
+        headers.append("Set-Cookie", clearSessionCookie(env, request));
+        return json({ ok: true }, { headers }, origin, env);
+      }
+
       if (url.pathname === "/api/v1/auth/session" && request.method === "POST") {
         const id = crypto.randomUUID().replace(/-/g, "").slice(0, 24);
         const headers = new Headers(corsHeaders(origin, env));
@@ -81,21 +117,6 @@ export default {
           `pasta_uid=${id}; Path=/; HttpOnly; SameSite=Lax; Max-Age=31536000`
         );
         return json({ userId: id, mode: "anonymous" }, { headers }, origin, env);
-      }
-
-      if (url.pathname === "/api/v1/auth/google" && request.method === "GET") {
-        return json(
-          {
-            ok: false,
-            mode: "stub",
-            message:
-              "Google OAuth via Worker is not wired in MVP. Use Cloudflare Access in front of the app or POST /api/v1/auth/session for anonymous ID.",
-            docs: "https://developers.cloudflare.com/cloudflare-one/policies/access/",
-          },
-          { status: 501 },
-          origin,
-          env
-        );
       }
 
       if (url.pathname === "/api/v1/catalog" && request.method === "GET") {
@@ -112,32 +133,52 @@ export default {
         return json({ recipe }, {}, origin, env);
       }
 
-      const userId = getUserId(request);
+      const auth = await resolveUser(request, env);
+
       if (url.pathname === "/api/v1/me/state") {
-        if (!userId) return json({ error: "Missing user id" }, { status: 401 }, origin, env);
+        if (!auth.userId) {
+          return json({ error: "Sign in required" }, { status: 401 }, origin, env);
+        }
+        if (auth.mode === "anonymous") {
+          return json(
+            { error: "Google sign-in required for cloud sync" },
+            { status: 403 },
+            origin,
+            env
+          );
+        }
         if (request.method === "GET") {
           const catalog = (await readCatalog(env)) as { recipes: unknown[] };
-          const state = (await readUserState(env, userId)) ?? defaultState(catalog.recipes);
+          const state = (await readUserState(env, auth.userId)) ?? defaultState(catalog.recipes);
           return json({ state }, {}, origin, env);
         }
         if (request.method === "PUT") {
           const body = (await request.json()) as { state: LocalAppState };
-          await env.PASTA_BUCKET.put(userStateKey(userId), JSON.stringify(body.state), {
+          await env.PASTA_BUCKET.put(userStateKey(auth.userId), JSON.stringify(body.state), {
             httpMetadata: { contentType: "application/json" },
           });
+          if (auth.user) {
+            await env.PASTA_BUCKET.put(
+              `users/${auth.userId}/profile.json`,
+              JSON.stringify(auth.user),
+              { httpMetadata: { contentType: "application/json" } }
+            );
+          }
           return json({ ok: true }, {}, origin, env);
         }
       }
 
       if (url.pathname === "/api/v1/variants" && request.method === "POST") {
-        if (!userId) return json({ error: "Missing user id" }, { status: 401 }, origin, env);
+        if (!auth.userId || auth.mode !== "google") {
+          return json({ error: "Sign in required" }, { status: 401 }, origin, env);
+        }
         const body = (await request.json()) as {
           parentId: string;
           variant: unknown;
           missingIngredients: string[];
           substitutes: Record<string, string>;
         };
-        const key = `users/${userId}/variants/${(body.variant as { id: string }).id}.json`;
+        const key = `users/${auth.userId}/variants/${(body.variant as { id: string }).id}.json`;
         await env.PASTA_BUCKET.put(key, JSON.stringify(body), {
           httpMetadata: { contentType: "application/json" },
         });
@@ -158,7 +199,9 @@ export default {
       }
 
       if (url.pathname === "/api/v1/photos" && request.method === "POST") {
-        if (!userId) return json({ error: "Missing user id" }, { status: 401 }, origin, env);
+        if (!auth.userId || auth.mode !== "google") {
+          return json({ error: "Sign in required" }, { status: 401 }, origin, env);
+        }
         const form = await request.formData();
         const file = form.get("file");
         const sessionId = String(form.get("sessionId") ?? "unknown");
@@ -166,7 +209,7 @@ export default {
           return json({ error: "file required" }, { status: 400 }, origin, env);
         }
         const ext = file.type.includes("png") ? "png" : "jpg";
-        const key = `photos/${userId}/${sessionId}-${Date.now()}.${ext}`;
+        const key = `photos/${auth.userId}/${sessionId}-${Date.now()}.${ext}`;
         await env.PASTA_BUCKET.put(key, await file.arrayBuffer(), {
           httpMetadata: { contentType: file.type || "image/jpeg" },
         });

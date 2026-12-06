@@ -59,9 +59,14 @@ export default function CompletePage() {
     <CookLayout title="Codex unlock" step={4} totalSteps={4}>
       <p className="text-sm text-[#6b7464]">
         Upload a photo of your {recipe.name} to unlock the codex entry.
+        {isApiConfigured() && (
+          <span className="mt-2 block text-xs">
+            Sign in with Google to upload photos to R2; otherwise use demo unlock below.
+          </span>
+        )}
         {!isApiConfigured() && (
           <span className="mt-2 block text-xs">
-            Dev mode: photo stays in-browser until Worker API URL is set.
+            Demo mode: photo stays in-browser until API proxy is enabled.
           </span>
         )}
       </p>

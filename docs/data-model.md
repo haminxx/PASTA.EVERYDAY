@@ -17,19 +17,21 @@ Same as the browser `localStorage` fallback (`src/lib/types.ts`):
 
 - `pantry`, `codex`, `sessions`, `recipes`, `cooksCompleted`, `lastPastaIndex`
 
-## Auth (MVP)
+## Auth
 
-- **Anonymous**: `POST /api/v1/auth/session` sets `pasta_uid` HttpOnly cookie; client also sends `X-Pasta-User-Id`.
-- **Google OAuth**: stub at `GET /api/v1/auth/google` — use **Cloudflare Access** in production or extend Worker with OAuth.
+- **Google OAuth 2.0** (primary): `GET /api/v1/auth/google` → `GET /api/v1/auth/google/callback` → sealed HttpOnly `pasta_session` cookie (`SESSION_SECRET`).
+- **User id**: `google_<Google sub>` for all `users/{id}/...` R2 keys.
+- **Profile**: `users/{id}/profile.json` (email, name, picture).
+- **Anonymous**: localStorage-only demo on the Next app; R2 sync endpoints return `401` / `403` without Google session.
 - **No Supabase**
 
 ## Worker API (`/api/v1/*`)
 
 - `GET /health`
+- `GET /auth/google`, `GET /auth/google/callback`, `GET /auth/me`, `POST /auth/logout`
 - `GET /catalog`, `GET /catalog/:id`
-- `GET|PUT /me/state`
-- `POST /variants`
-- `POST /photos`, `GET /photos/{key...}`
+- `GET|PUT /me/state` (Google session required)
+- `POST /variants`, `POST /photos`, `GET /photos/{key...}` (Google session required)
 - `POST /recipes/ingest` (stub)
 
 ## Pages integration

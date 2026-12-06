@@ -9,3 +9,7 @@ preview_bucket_name = "pasta-everyday-data"
 
 [vars]
 CORS_ORIGIN = "*"
+FRONTEND_URL = "http://localhost:3000"
+
+# Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET
+# Optional: OAUTH_REDIRECT_URI, COOKIE_SECURE=true (production)

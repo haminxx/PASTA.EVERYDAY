@@ -1,13 +1,18 @@
 "use client";
 
 import { apiFetch, isApiConfigured } from "@/lib/api-client";
+import { fetchAuthMe } from "@/lib/auth-client";
 import { loadLocalState, saveLocalState } from "@/lib/local-store";
 import type { LocalAppState } from "@/lib/types";
-import { ensureApiUser } from "@/lib/user-id";
+
+async function isSignedIn(): Promise<boolean> {
+  if (!isApiConfigured()) return false;
+  const me = await fetchAuthMe();
+  return me.authenticated;
+}
 
 export async function pullRemoteState(): Promise<LocalAppState | null> {
-  if (!isApiConfigured()) return null;
-  await ensureApiUser();
+  if (!(await isSignedIn())) return null;
   try {
     const res = await apiFetch("/api/v1/me/state");
     if (!res.ok) return null;
@@ -21,7 +26,7 @@ export async function pullRemoteState(): Promise<LocalAppState | null> {
 }
 
 export async function pushRemoteState(state: LocalAppState): Promise<void> {
-  if (!isApiConfigured()) return;
+  if (!(await isSignedIn())) return;
   try {
     await apiFetch("/api/v1/me/state", {
       method: "PUT",
@@ -36,8 +41,7 @@ export async function uploadCookPhoto(
   sessionId: string,
   file: File
 ): Promise<string | null> {
-  if (!isApiConfigured()) return null;
-  await ensureApiUser();
+  if (!(await isSignedIn())) return null;
   const form = new FormData();
   form.append("file", file);
   form.append("sessionId", sessionId);

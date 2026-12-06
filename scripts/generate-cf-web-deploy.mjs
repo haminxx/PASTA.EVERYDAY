@@ -40,10 +40,13 @@ const manifest = await buildAssetManifest(STATIC_DIR);
 const filesB64 = await readFilesBase64(manifest);
 const API_ORIGIN = "https://pasta-everyday-api.wildkid123456.workers.dev";
 const workerModules = await collectWorkerModules(WORKER_DIR);
+const STATIC_MIME_INJECT =
+  'let __u=new URL(e.url);if(__u.pathname.startsWith("/_next/static/")){let __s=await t.ASSETS.fetch(e);if(__s.ok){let __h=new Headers(__s.headers);let __q=__u.pathname.toLowerCase();if(__q.endsWith(".css"))__h.set("content-type","text/css; charset=utf-8");else if(__q.endsWith(".js"))__h.set("content-type","application/javascript; charset=utf-8");else if(__q.endsWith(".mjs"))__h.set("content-type","application/javascript; charset=utf-8");else if(__q.endsWith(".woff2"))__h.set("content-type","font/woff2");else if(__q.endsWith(".woff"))__h.set("content-type","font/woff");else if(__q.endsWith(".json"))__h.set("content-type","application/json; charset=utf-8");return new Response(__s.body,{status:__s.status,headers:__h})}return __s}';
 const API_PROXY_INJECT =
-  'let __u=new URL(e.url);if(__u.pathname==="/corbel-api"||__u.pathname.startsWith("/corbel-api/")){let __r=__u.pathname==="/corbel-api"?"":__u.pathname.slice(11);let __p="/api/v1"+__r;let __t=new URL(__p+__u.search,"' +
+  'if(__u.pathname==="/corbel-api"||__u.pathname.startsWith("/corbel-api/")){let __r=__u.pathname==="/corbel-api"?"":__u.pathname.slice(11);let __p="/api/v1"+__r;let __t=new URL(__p+__u.search,"' +
   API_ORIGIN +
   '");return fetch(__t,{method:e.method,headers:e.headers,body:e.method==="GET"||e.method==="HEAD"?void 0:e.body,redirect:"manual"})}';
+const FETCH_INJECT = STATIC_MIME_INJECT + API_PROXY_INJECT;
 if (workerModules["index.js"]) {
   const entry = workerModules["index.js"];
   const hook = "async fetch(e,t,n){";
@@ -53,7 +56,7 @@ if (workerModules["index.js"]) {
   }
   const insertAt = at + hook.length;
   workerModules["index.js"] =
-    entry.slice(0, insertAt) + API_PROXY_INJECT + entry.slice(insertAt);
+    entry.slice(0, insertAt) + FETCH_INJECT + entry.slice(insertAt);
 }
 
 const fn = `async () => {

@@ -18,6 +18,8 @@ Global pasta codex web app: Corbel dashboard, warp carousel cook start, frosted 
 
 The production UI is built with `npm run pages:build:prod`, which sets `NEXT_PUBLIC_API_URL` so the browser calls the API worker directly (CORS via `CORS_ORIGIN` on `pasta-everyday-api`). Cloudflare’s `*.workers.dev` hostname blocks many same-origin `/api/v1` paths, so same-origin proxying is not used there.
 
+**Web worker deploy:** `node scripts/generate-cf-web-deploy.mjs` then Cloudflare MCP `execute`. The deploy injects a `Content-Type` fix for `/_next/static/*` (Workers asset upload serves CSS/JS as `text/plain` without it — Tailwind never applies).
+
 For a custom domain or Pages URL, you can use Next rewrites (`NEXT_PUBLIC_API_PROXY=true`) and optional Worker routes so `/api/v1/*` shares the app origin.
 
 Catalog is stored in R2 at `catalog/recipes.json` (seeded via `cd worker && npm run seed`).

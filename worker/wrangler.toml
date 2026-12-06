@@ -1,15 +1,20 @@
 name = "pasta-everyday-api"
 main = "src/index.ts"
 compatibility_date = "2024-09-23"
+workers_dev = true
 
-[[r2_buckets]]
-binding = "PASTA_BUCKET"
-bucket_name = "pasta-everyday-data"
-preview_bucket_name = "pasta-everyday-data"
+[[kv_namespaces]]
+binding = "PASTA_KV"
+id = "24401b6b8c7c4301b95546d459144f1e"
+
+# Enable R2 in dashboard, create pasta-everyday-data, then uncomment:
+# [[r2_buckets]]
+# binding = "PASTA_BUCKET"
+# bucket_name = "pasta-everyday-data"
 
 [vars]
-CORS_ORIGIN = "*"
-FRONTEND_URL = "http://localhost:3000"
+CORS_ORIGIN = "https://pasta-everyday.pages.dev"
+FRONTEND_URL = "https://pasta-everyday.pages.dev"
+COOKIE_SECURE = "true"
 
 # Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET
-# Optional: OAUTH_REDIRECT_URI, COOKIE_SECURE=true (production)

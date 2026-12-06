@@ -6,6 +6,12 @@ import {
   startGoogleOAuth,
 } from "./auth";
 import type { Env, LocalAppState } from "./types";
+import {
+  storageGetBytes,
+  storageGetText,
+  storagePutBytes,
+  storagePutText,
+} from "./storage";
 import seedCatalog from "./seed-catalog.json";
 
 const CATALOG_KEY = "catalog/recipes.json";
@@ -48,18 +54,16 @@ function userStateKey(userId: string) {
 }
 
 async function readCatalog(env: Env) {
-  const obj = await env.PASTA_BUCKET.get(CATALOG_KEY);
-  if (obj) return obj.json();
-  await env.PASTA_BUCKET.put(CATALOG_KEY, JSON.stringify(seedCatalog), {
-    httpMetadata: { contentType: "application/json" },
-  });
+  const raw = await storageGetText(env, CATALOG_KEY);
+  if (raw) return JSON.parse(raw);
+  await storagePutText(env, CATALOG_KEY, JSON.stringify(seedCatalog));
   return seedCatalog;
 }
 
 async function readUserState(env: Env, userId: string): Promise<LocalAppState | null> {
-  const obj = await env.PASTA_BUCKET.get(userStateKey(userId));
-  if (!obj) return null;
-  return obj.json() as Promise<LocalAppState>;
+  const raw = await storageGetText(env, userStateKey(userId));
+  if (!raw) return null;
+  return JSON.parse(raw) as LocalAppState;
 }
 
 function defaultState(catalogRecipes: unknown[]): LocalAppState {
@@ -154,14 +158,12 @@ export default {
         }
         if (request.method === "PUT") {
           const body = (await request.json()) as { state: LocalAppState };
-          await env.PASTA_BUCKET.put(userStateKey(auth.userId), JSON.stringify(body.state), {
-            httpMetadata: { contentType: "application/json" },
-          });
+          await storagePutText(env, userStateKey(auth.userId), JSON.stringify(body.state));
           if (auth.user) {
-            await env.PASTA_BUCKET.put(
+            await storagePutText(
+              env,
               `users/${auth.userId}/profile.json`,
-              JSON.stringify(auth.user),
-              { httpMetadata: { contentType: "application/json" } }
+              JSON.stringify(auth.user)
             );
           }
           return json({ ok: true }, {}, origin, env);
@@ -179,9 +181,7 @@ export default {
           substitutes: Record<string, string>;
         };
         const key = `users/${auth.userId}/variants/${(body.variant as { id: string }).id}.json`;
-        await env.PASTA_BUCKET.put(key, JSON.stringify(body), {
-          httpMetadata: { contentType: "application/json" },
-        });
+        await storagePutText(env, key, JSON.stringify(body));
         return json({ ok: true, key }, {}, origin, env);
       }
 
@@ -210,9 +210,12 @@ export default {
         }
         const ext = file.type.includes("png") ? "png" : "jpg";
         const key = `photos/${auth.userId}/${sessionId}-${Date.now()}.${ext}`;
-        await env.PASTA_BUCKET.put(key, await file.arrayBuffer(), {
-          httpMetadata: { contentType: file.type || "image/jpeg" },
-        });
+        await storagePutBytes(
+          env,
+          key,
+          await file.arrayBuffer(),
+          file.type || "image/jpeg"
+        );
         const photoUrl = `${url.origin}/api/v1/photos/${encodeURIComponent(key)}`;
         return json({ ok: true, key, photoUrl }, {}, origin, env);
       }
@@ -223,10 +226,12 @@ export default {
         if (!key.startsWith("photos/")) {
           return json({ error: "Forbidden" }, { status: 403 }, origin, env);
         }
-        const obj = await env.PASTA_BUCKET.get(key);
+        const obj = await storageGetBytes(env, key);
         if (!obj) return json({ error: "Not found" }, { status: 404 }, origin, env);
         const headers = new Headers(corsHeaders(origin, env));
-        obj.writeHttpMetadata(headers);
+        if (obj.httpMetadata?.contentType) {
+          headers.set("Content-Type", obj.httpMetadata.contentType);
+        }
         headers.set("Cache-Control", "public, max-age=86400");
         return new Response(obj.body, { headers });
       }

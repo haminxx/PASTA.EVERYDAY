@@ -15,7 +15,8 @@ export type LocalAppState = {
 };
 
 export type Env = {
-  PASTA_BUCKET: R2Bucket;
+  PASTA_BUCKET?: R2Bucket;
+  PASTA_KV?: KVNamespace;
   CORS_ORIGIN?: string;
   COOKIE_SECURE?: string;
   SESSION_SECRET?: string;

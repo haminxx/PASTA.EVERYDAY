@@ -21,9 +21,10 @@ export function CookLayout({
     <div className="min-h-screen bg-[#f4f6f1]">
       <header className="border-b border-[#d8e0d2] bg-white/80 px-4 py-4 backdrop-blur-md md:px-8">
         <div className="mx-auto flex max-w-3xl items-center gap-4">
-          <Button variant="ghost" size="icon" asChild>
+          <Button variant="ghost" size="sm" className="gap-2" asChild>
             <Link href="/">
               <ArrowLeft className="h-4 w-4" />
+              Back to menu
             </Link>
           </Button>
           <div className="flex-1">

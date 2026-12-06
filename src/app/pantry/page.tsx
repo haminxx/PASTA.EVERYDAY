@@ -1,7 +1,5 @@
 "use client";
 
-import Link from "next/link";
-import { CorbelSalesDashboard } from "@/components/ui/corbel-sales-dashboard";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
@@ -12,16 +10,6 @@ import { useState } from "react";
 export default function PantryPage() {
   const { state, update } = useAppState();
   const [newItem, setNewItem] = useState("");
-
-  const canonical = state.recipes.filter((r) => !r.isVariant);
-  const stats = {
-    codexUnlocked: state.codex.length,
-    codexTotal: canonical.length,
-    cooksCompleted: state.cooksCompleted,
-    pantryReady: state.pantry.filter((p) => p.checked).length,
-    pantryTotal: state.pantry.length,
-    streakDays: Math.min(7, state.cooksCompleted),
-  };
 
   const addItem = () => {
     const name = newItem.trim();
@@ -34,20 +22,17 @@ export default function PantryPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f4f6f1]">
-      <CorbelSalesDashboard
-        stats={stats}
-        codexRows={[]}
-        shoppingPreview={state.pantry.filter((p) => !p.checked).map((p) => p.name)}
-        activeNav="pantry"
-      />
-      <div className="mx-auto max-w-xl space-y-4 px-4 pb-12 md:px-8">
-        <h2 className="text-lg font-semibold">Kitchen pantry · 팬트리</h2>
+    <div className="min-h-screen bg-[#12100e] px-4 pt-8 text-[#f0ebe3] md:px-8">
+      <header className="mx-auto max-w-xl pb-6">
+        <h1 className="text-2xl font-semibold text-[#f5efe6]">Kitchen pantry</h1>
+        <p className="text-sm text-[#9a8f82]">팬트리 · shopping checklist</p>
+      </header>
+      <div className="mx-auto max-w-xl space-y-4 pb-8">
         <ul className="space-y-2">
           {state.pantry.map((item) => (
             <li
               key={item.id}
-              className="flex items-center gap-3 rounded-lg border border-[#dde5d6] bg-white px-4 py-3"
+              className="flex items-center gap-3 rounded-lg border border-[#3d3530] bg-[#221e1a]/90 px-4 py-3"
             >
               <Checkbox
                 checked={item.checked}
@@ -60,12 +45,9 @@ export default function PantryPage() {
                   }))
                 }
               />
-              <span className={item.checked ? "" : "text-[#8a5a42] font-medium"}>
+              <span className={item.checked ? "text-[#8a7f72]" : "font-medium text-[#e8a87c]"}>
                 {item.name}
               </span>
-              {!item.checked && (
-                <span className="ml-auto text-xs text-[#8a9484]">Need · 구매</span>
-              )}
             </li>
           ))}
         </ul>
@@ -75,12 +57,12 @@ export default function PantryPage() {
             value={newItem}
             onChange={(e) => setNewItem(e.target.value)}
             onKeyDown={(e) => e.key === "Enter" && addItem()}
+            className="border-[#3d3530] bg-[#1a1612] text-[#f0ebe3]"
           />
-          <Button onClick={addItem}>Add</Button>
+          <Button onClick={addItem} className="bg-[#e8a87c] text-[#1a1410]">
+            Add
+          </Button>
         </div>
-        <Button variant="outline" asChild>
-          <Link href="/">Back</Link>
-        </Button>
       </div>
     </div>
   );
